@@ -55,7 +55,6 @@ const TIERS = [
       "Everything in Local Dominator, plus:",
       "Custom 24/7 AI Receptionist trained on your knowledge base",
       "Headless CMS integration (Sanity / Supabase) for instant edits",
-      "Interactive ROI Calculators & Before/After Showmanship widgets",
       "Multi-Language i18n Architecture (English, Spanish, French, Arabic)",
       "Automated Zapier / Make / HubSpot CRM Pipelines",
       "Direct Private Slack Channel with Senior Solutions Architect",

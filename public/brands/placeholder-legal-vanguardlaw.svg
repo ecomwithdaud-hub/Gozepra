@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" role="img" aria-label="Vanguard Law logo">
+  <rect x="2" y="6" width="40" height="36" rx="10" fill="#7C3AED" fill-opacity="0.12"/>
+  <path d="M22 13v22M14 17h16M14 17l-3 8h6l-3-8zm16 0l-3 8h6l-3-8zM16 35h12" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <text x="50" y="25" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="800" fill="#0F172A">Vanguard Law</text>
+  <text x="50" y="38" font-family="system-ui,-apple-system,sans-serif" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#7C3AED">LEGAL</text>
+</svg>

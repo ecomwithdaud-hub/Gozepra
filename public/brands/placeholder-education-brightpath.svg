@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" role="img" aria-label="BrightPath Academy logo">
+  <rect x="2" y="6" width="40" height="36" rx="10" fill="#4F46E5" fill-opacity="0.12"/>
+  <path d="M22 14L10 20l12 6 12-6-12-6z" fill="#4F46E5"/><path d="M14 23v7c0 2 4 4 8 4s8-2 8-4v-7" stroke="#818CF8" stroke-width="2.5" fill="none"/>
+  <text x="50" y="25" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="800" fill="#0F172A">BrightPath Academy</text>
+  <text x="50" y="38" font-family="system-ui,-apple-system,sans-serif" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#4F46E5">EDUCATION</text>
+</svg>

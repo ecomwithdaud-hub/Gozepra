@@ -19,7 +19,9 @@ import {
   Scissors,
   Search,
   ShieldCheck,
+  Code2,
   ShoppingBag,
+  Smartphone,
   Sparkles,
   Stethoscope,
   TrendingUp,
@@ -192,75 +194,112 @@ const INDUSTRY_PROFILES = [
   },
 ];
 
-// Plain English Solutions - Pictorial with Visual Images & Pills
+// Plain English Solutions - Lead Software, SaaS & Mobile Services First + Existing Offerings
 const PLAIN_ENGLISH_SOLUTIONS = [
   {
     number: "01",
-    title: "Your 24/7 Digital Storefront",
-    subtitle: "Web Development in Plain English",
-    icon: Globe2,
-    badge: "Credibility & Trust",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80",
-    pills: ["⚡ <1s Speed", "📱 100% Mobile", "🛍️ E-Commerce"],
+    title: "Custom Cloud-Native Software",
+    subtitle: "Software Development",
+    href: "/services/software-development",
+    icon: Code2,
+    badge: "Lead Offering",
+    image: "/portfolio/web-apps/content-repurposing-platform.png",
+    pills: ["☁️ Cloud-Native", "🔐 Secure APIs", "⚡ Enterprise Scale"],
     description:
-      "A fast, beautiful website that looks established, works effortlessly on phones, and gives customers the confidence to pick up the phone or place an order.",
+      "Tailored business software, portals, and internal operations platforms built to automate workflows and scale reliably.",
     bullets: [
-      "Loads in under 1 second on any mobile network",
-      "Clear contact numbers, service lists & pricing guides",
-      "You own 100% of the website forever (no monthly hostage fees)",
+      "Custom dashboards, client portals & backend APIs",
+      "Cloud-native architecture on AWS, Docker & PostgreSQL",
+      "100% source code & IP ownership from day one",
     ],
   },
   {
     number: "02",
-    title: "Your 24/7 Virtual Assistant",
-    subtitle: "AI Automation in Plain English",
-    icon: Bot,
-    badge: "Never Miss A Lead",
-    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
-    pills: ["🤖 24/7 AI Bot", "📲 Phone Alerts", "⚡ Instant Quote"],
+    title: "SaaS App & Product Engineering",
+    subtitle: "SaaS App & Product Development",
+    href: "/services/saas-development",
+    icon: Layers,
+    badge: "Lead Offering",
+    image: "/portfolio/wiki-rg/wiki-rg-analytics.jpeg",
+    pills: ["🚀 Multi-Tenant", "💳 Stripe Billing", "🤖 Embedded AI"],
     description:
-      "A smart digital assistant on your website. When customers inquire at midnight, on weekends, or while you're busy on a job, it answers them in 5 seconds and books the lead.",
+      "Launch and scale subscription-ready SaaS products complete with user accounts, team workspaces, billing, and analytics.",
     bullets: [
-      "Answers common pricing, timing, and service questions",
-      "Collects customer phone numbers and job details",
-      "Sends qualified leads straight to your personal phone",
+      "Rapid MVP to enterprise multi-tenant architecture",
+      "Built-in subscriptions, auth & real-time dashboards",
+      "Engineered for high uptime and global users",
     ],
   },
   {
     number: "03",
-    title: "Getting Found Before Competitors",
-    subtitle: "SEO & Growth in Plain English",
-    icon: Search,
-    badge: "More Customers Finding You",
-    image: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=600&q=80",
-    pills: ["📍 #1 Google Maps", "🎯 Meta/TikTok Ads", "⭐ 5-Star Reviews"],
+    title: "iOS & Android Mobile Apps",
+    subtitle: "Mobile App Development",
+    href: "/services/mobile-app-development",
+    icon: Smartphone,
+    badge: "Lead Offering",
+    image: "/portfolio/web-apps/resume-optimization-platform.png",
+    pills: ["📱 iOS & Android", "🔔 Push Alerts", "⚡ Native Speed"],
     description:
-      "When local customers search on Google, TikTok, or Instagram for what you sell, your business shows up at the top with great reviews and proof of your work.",
+      "Put your business in every customer's pocket with sleek, fast iOS and Android apps built with React Native and Flutter.",
     bullets: [
-      "Rank at the top of local Google Maps in your area",
-      "Targeted ads on Meta & TikTok aimed only at real buyers",
-      "Showcase verified customer reviews and past projects",
+      "Cross-platform & native iOS / Android builds",
+      "Offline sync, push notifications & secure payments",
+      "Complete App Store & Google Play launch support",
     ],
   },
   {
     number: "04",
-    title: "Zero Tech Headaches For You",
-    subtitle: "Managed Care in Plain English",
-    icon: ShieldCheck,
-    badge: "Peace of Mind",
-    image: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=80",
-    pills: ["🛡️ 100% Managed", "📞 Direct Dev Line", "🔄 Free Updates"],
+    title: "High-Conversion Web Platforms",
+    subtitle: "Web Development",
+    href: "/services/web-development",
+    icon: Globe2,
+    badge: "Web & Portals",
+    image: "/portfolio/websites/custom-frontend-showcase.jpg",
+    pills: ["⚡ <1s Speed", "📱 100% Mobile", "🛍️ E-Commerce"],
     description:
-      "You run your business. We handle all hosting, domain renewals, security, speed updates, and technical maintenance. You never have to write code or worry about your site crashing.",
+      "Fast, modern web applications and digital storefronts that load in under a second and turn visitors into customers.",
     bullets: [
-      "100% managed hosting and security encryption",
-      "Direct phone and email access to Mr. Daud Lashari & senior developers",
-      "Free updates and changes whenever your services grow",
+      "Loads in under 1 second on any mobile network",
+      "Next.js, React, WordPress, Webflow & Shopify builds",
+      "You own 100% of your platform with zero lock-in",
+    ],
+  },
+  {
+    number: "05",
+    title: "24/7 AI Agents & Automation",
+    subtitle: "AI Agents / Bots",
+    href: "/services/ai-agents-bots",
+    icon: Bot,
+    badge: "Replace Manual Work",
+    image: "/portfolio/web-apps/interactive-story-experience.png",
+    pills: ["🤖 24/7 AI Bot", "📞 Voice & Chat", "⚡ Make / n8n"],
+    description:
+      "Autonomous AI chat & voice agents and workflow automations that answer inquiries in seconds, qualify leads, and sync your CRM.",
+    bullets: [
+      "Answers customer questions & books leads 24/7",
+      "Automates repetitive ops with Make, n8n & Zapier",
+      "Cuts manpower costs while multiplying output",
+    ],
+  },
+  {
+    number: "06",
+    title: "Search, Growth & Managed Care",
+    subtitle: "SEO, Marketing & Cloud Support",
+    href: "/services/seo-geo-aeo",
+    icon: Search,
+    badge: " Scale & Support",
+    image: "/portfolio/marketing/campaign-spend-proof-01.jpeg",
+    pills: ["📍 SEO / AEO", "🎯 Paid Growth", "🛡️ 24/7 Support"],
+    description:
+      "Rank across Google & AI search engines, scale acquisition campaigns, and keep your cloud infrastructure running smoothly.",
+    bullets: [
+      "Technical SEO, GEO/AEO & local Google Maps dominance",
+      "Data-driven Meta, Google & B2B cold outreach",
+      "100% managed cloud hosting, security & updates",
     ],
   },
 ];
 
-// 3-Step Simple Process with Visual Imagery
 const HOW_IT_WORKS_STEPS = [
   {
     step: "1",
@@ -326,7 +365,7 @@ export function HumanBusinessBridge() {
             <span className="font-semibold text-slate-900">
               Under the supervision of Mr. Daud Lashari and our specialized team
             </span>
-            , we build your website, bring you customers, and handle all the technology from A to Z.
+            , we build your software, mobile apps, and AI systems, bring you customers, and handle all the technology from A to Z.
           </p>
 
           {/* Mode Switcher Pill */}
@@ -513,7 +552,7 @@ export function HumanBusinessBridge() {
                       href="/contact"
                       className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-blue-600 py-3 text-xs font-extrabold uppercase tracking-wider text-white shadow-soft transition-all hover:bg-blue-700"
                     >
-                      <span>Get a Website Like This For Your Business</span>
+                      <span>Talk to us — Build Software For Your Business</span>
                       <ArrowRight className="h-4 w-4" />
                     </Link>
                     <p className="mt-2 text-[11px] text-slate-400">
@@ -538,11 +577,11 @@ export function HumanBusinessBridge() {
               What We Actually Solve For You
             </h3>
             <p className="mt-2 text-xs text-slate-600 sm:mt-3 sm:text-base">
-              You don’t need 5 different agencies for websites, ads, and support. We provide complete turnkey execution.
+              Cloud-native software, SaaS products, mobile apps, AI automation, and digital growth—engineered under one roof.
             </p>
           </div>
 
-          <div className="mt-8 grid grid-cols-2 gap-2.5 sm:mt-12 sm:gap-6 md:grid-cols-2">
+          <div className="mt-8 grid grid-cols-2 gap-2.5 sm:mt-12 sm:gap-6 lg:grid-cols-3">
             {PLAIN_ENGLISH_SOLUTIONS.map((sol, solIdx) => {
               const Icon = sol.icon;
               return (
@@ -607,10 +646,10 @@ export function HumanBusinessBridge() {
                         </div>
                       </div>
 
-                      <div className="mx-3 mb-2.5 flex items-center justify-between border-t border-slate-800 pt-2 text-[9px] font-bold text-cyan-400 sm:mx-6 sm:mb-5 sm:pt-4 sm:text-xs">
-                        <span>100% Done-For-You</span>
+                      <Link href={sol.href || "/services"} className="mx-3 mb-2.5 flex items-center justify-between border-t border-slate-800 pt-2 text-[9px] font-bold text-cyan-400 hover:text-cyan-300 sm:mx-6 sm:mb-5 sm:pt-4 sm:text-xs">
+                        <span>Explore Service</span>
                         <ArrowRight className="h-3 w-3 transition-transform group-hover:translate-x-1 sm:h-4 sm:w-4" />
-                      </div>
+                      </Link>
                     </div>
                   </TiltCard>
                 </div>

@@ -1,13 +1,12 @@
 import { AeoStructuredAnswers } from "@/components/sections/aeo-structured-answers";
+import { AiToolsAutomationSection } from "@/components/sections/ai-tools-automation-section";
 import { ContactSection } from "@/components/sections/contact-section";
 import { DevCrafterHomeExperience } from "@/components/sections/devcrafter-home-experience";
 import { HomeHero } from "@/components/sections/home-hero";
 import { HumanBusinessBridge } from "@/components/sections/human-business-bridge";
 import { InteractiveServiceDemos } from "@/components/sections/interactive-service-demos";
 import { TestimonialsSection } from "@/components/sections/testimonials-section";
-import { TheShiftSection } from "@/components/sections/TheShiftSection";
 import { WhyUs } from "@/components/sections/why-us";
-import { VirtualOfficeBanner } from "@/components/sections/VirtualOfficeBanner";
 import { siteMeta } from "@/lib/site";
 
 export default function HomePage() {
@@ -23,6 +22,7 @@ export default function HomePage() {
       {
         "@type": "ContactPoint",
         email: siteMeta.email,
+        telephone: siteMeta.phone,
         contactType: "sales",
       },
     ],
@@ -34,20 +34,19 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      {/* Original Core Hero & Full Agency Content Preserved */}
       <HomeHero />
       <HumanBusinessBridge />
       <InteractiveServiceDemos />
       <DevCrafterHomeExperience />
-      <TheShiftSection />
-      <VirtualOfficeBanner />
+      {/* AI Tools & Automation section placed between the portfolio teaser and the stats row (WhyUs) */}
+      <AiToolsAutomationSection />
       <WhyUs />
       <TestimonialsSection />
       <AeoStructuredAnswers
         pageUrl="https://gozepra.tech"
-        pageTitle="Zepra Tech | Premium Web, AI & Digital Growth Agency"
-        aiSummaryTitle="What is Zepra Tech?"
-        aiSummaryBody="Zepra Tech is a full-service digital engineering agency delivering custom web development, autonomous AI automation, e-commerce platforms, UI/UX design, performance marketing, and B2B cold outreach pipelines for ambitious businesses in the US, Pakistan, and worldwide."
+        pageTitle="Zepra Tech | Cloud-Native Software, SaaS, Mobile Apps & AI Automation"
+        aiSummaryTitle="What does Zepra Tech engineer?"
+        aiSummaryBody="Zepra Tech is a cloud-native software engineering agency delivering custom software development, multi-tenant SaaS products, iOS & Android mobile apps, autonomous AI automation, e-commerce platforms, and digital growth systems for businesses in the US, Pakistan, and worldwide."
       />
       <ContactSection />
     </>

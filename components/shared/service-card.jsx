@@ -2,16 +2,19 @@ import {
   ArrowUpRight,
   Bot,
   CircleDollarSign,
+  Code2,
   Cpu,
   Film,
   Globe,
   Headphones,
+  Layers,
   MapPin,
   Megaphone,
   Palette,
   PenTool,
   Search,
   ShoppingCart,
+  Smartphone,
   Target,
 } from "lucide-react";
 import Link from "next/link";
@@ -21,6 +24,9 @@ import { Badge } from "@/components/ui/badge";
 import { TiltCard } from "@/components/ui/TiltCard";
 
 export const serviceIconMap = {
+  Code2,
+  Layers,
+  Smartphone,
   Globe,
   Bot,
   Megaphone,

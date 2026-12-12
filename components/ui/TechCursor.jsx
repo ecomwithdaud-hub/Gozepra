@@ -1,10 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { usePathname } from "next/navigation";
 
 export function TechCursor() {
-  const pathname = usePathname();
   const dotRef = useRef(null);
   const ringRef = useRef(null);
 
@@ -14,10 +12,7 @@ export function TechCursor() {
   const [isMouseDown, setIsMouseDown] = useState(false);
   const [cursorLabel, setCursorLabel] = useState("");
 
-  const isVirtualOffice = pathname?.startsWith("/virtual-office");
-
   useEffect(() => {
-    if (isVirtualOffice) return undefined;
     if (typeof window === "undefined") return undefined;
     if (window.matchMedia("(pointer: coarse)").matches) return undefined;
 
@@ -167,9 +162,7 @@ export function TechCursor() {
       document.documentElement.classList.remove("custom-cursor-active");
       if (frameId) window.cancelAnimationFrame(frameId);
     };
-  }, [isVirtualOffice]);
-
-  if (isVirtualOffice) return null;
+  }, []);
 
   return (
     <div

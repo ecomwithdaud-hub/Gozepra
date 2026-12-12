@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" role="img" aria-label="Glow logo">
+  <circle cx="57" cy="32" r="18" fill="#ec4899"/>
+  <circle cx="57" cy="32" r="8" fill="#fff"/>
+  <g stroke="#ec4899" stroke-width="4" stroke-linecap="round">
+    <path d="M57 5v8M57 51v8M30 32h-8M92 32h-8M38 13l6 6M70 45l6 6M38 51l6-6M70 19l6-6"/>
+  </g>
+  <path d="M106 17h38v10h-26v6h22v9h-22v7h27v10h-39V17Z" fill="#1e293b"/>
+</svg>

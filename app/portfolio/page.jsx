@@ -1,9 +1,9 @@
 import { UnifiedPortfolioHub } from "@/components/sections/unified-portfolio-hub";
 
 export const metadata = {
-  title: "Portfolio & Case Studies | 24+ Live Web Builds, AI & Growth Proof",
+  title: "Portfolio & Case Studies | Cloud-Native Software, SaaS, Mobile & AI",
   description:
-    "Explore Zepra Tech's unified portfolio and case studies hub: 24 live US industry demo websites, client web deployments, enterprise architecture breakdowns, and marketing proof.",
+    "Explore Zepra Tech's shipped software platforms, SaaS dashboards, mobile apps, live AI agent demos, and verified growth case studies.",
 };
 
 export default function PortfolioPage() {

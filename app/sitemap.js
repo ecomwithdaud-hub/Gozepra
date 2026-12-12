@@ -1,16 +1,24 @@
-import { navItems, siteMeta } from "@/lib/site";
+import { legalLinks, projectSubLinks, services, siteMeta } from "@/lib/site";
 
 export default function sitemap() {
-  const pages = navItems.flatMap((item) => [
-    ...(item.href ? [item.href] : []),
-    ...(item.children?.map((child) => child.href) ?? []),
-  ]);
-  const uniquePages = [...new Set(pages)];
+  const coreRoutes = [
+    "/",
+    "/about",
+    "/services",
+    "/portfolio",
+    "/contact",
+    "/cold-outreaching",
+    ...services.map((s) => s.href),
+    ...projectSubLinks.map((p) => p.href),
+    ...legalLinks.map((l) => l.href),
+  ];
+
+  const uniquePages = [...new Set(coreRoutes)];
 
   return uniquePages.map((href) => ({
     url: `${siteMeta.url}${href}`,
     lastModified: new Date(),
     changeFrequency: href === "/" ? "weekly" : "monthly",
-    priority: href === "/" ? 1 : 0.8,
+    priority: href === "/" ? 1 : href.startsWith("/services/") ? 0.9 : 0.8,
   }));
 }

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 64" role="img" aria-label="Veloce logo">
+  <path d="M12 17h34l18 30h-15L12 17Z" fill="#0f172a"/>
+  <path d="M46 17h34l18 30H83L46 17Z" fill="#2563eb"/>
+  <path d="M80 17h34l18 30h-15L80 17Z" fill="#38bdf8"/>
+  <path d="M14 53h116" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+</svg>

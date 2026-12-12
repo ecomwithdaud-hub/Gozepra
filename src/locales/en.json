@@ -5,8 +5,6 @@
     "services": "Services",
     "portfolio": "Portfolio",
     "projects": "Projects",
-    "roiEstimator": "ROI Estimator",
-    "virtualOffice": "Virtual Office 3D",
     "contact": "Contact",
     "portal": "Agency Portal",
     "viewServices": "View Services",
@@ -21,10 +19,10 @@
     "thumbnailDesigningDescription": "YouTube thumbnail concepts, bold covers, and visual storytelling layouts."
   },
   "hero": {
-    "eyebrow": "Digital delivery, built around outcomes",
-    "titleLead": "Build digital systems that move your business",
-    "titleAccent": "forward.",
-    "description": "Strategy, engineering, AI, and growth expertise in one accountable team, helping ambitious businesses turn digital complexity into measurable progress.",
+    "eyebrow": "Cloud-native software, SaaS, mobile apps & AI automation",
+    "titleLead": "Cloud-native software, SaaS, mobile apps &",
+    "titleAccent": "AI automation.",
+    "description": "We engineer scalable custom software, SaaS products, mobile apps, and autonomous AI workflows that replace manual work and accelerate growth.",
     "projectCta": "Talk through your project",
     "capabilitiesCta": "Explore capabilities",
     "ownership": "Clear ownership",
@@ -37,34 +35,46 @@
     "improve": "Improve",
     "connectedTeam": "A connected team, accountable delivery",
     "capabilities": [
-      "Web platforms",
-      "AI automation",
-      "Ecommerce",
-      "Search growth",
-      "Paid media",
-      "Product design"
+      "Custom Software",
+      "SaaS Products",
+      "Mobile Apps",
+      "AI Automation",
+      "Cloud & DevOps",
+      "E-Commerce"
     ],
     "highlights": [
       {
-        "title": "Web platforms that convert",
-        "description": "Premium websites, ecommerce stores, and business systems designed to look credible and perform under real client pressure."
+        "title": "Cloud-native software that scales",
+        "description": "Custom software, SaaS platforms, and mobile apps engineered for speed, security, and real enterprise load."
       },
       {
-        "title": "AI workflows with business value",
-        "description": "From bots to process automation, we build practical AI systems that improve response time, operations, and lead handling."
+        "title": "AI workflows that replace manual work",
+        "description": "Autonomous AI agents and automation pipelines that cut manpower, speed up operations, and run 24/7."
       },
       {
-        "title": "Growth support beyond launch",
-        "description": "Marketing, SEO, content, support, and optimization keep your digital presence working after the build phase ends."
+        "title": "Growth & lifecycle engineering",
+        "description": "Cloud DevOps, SEO, digital marketing, and dedicated engineering support beyond launch."
       }
     ]
   },
   "services": {
     "eyebrow": "Services",
-    "title": "A complete digital services stack under one trusted brand.",
+    "title": "Cloud-native software, SaaS, mobile & AI engineering under one roof.",
     "cta": "Start a project discussion",
     "agencyService": "Agency service",
     "items": [
+      {
+        "title": "Software Development",
+        "summary": "Cloud-native custom software, enterprise portals, APIs, and mission-critical business systems built for speed, security, and scale."
+      },
+      {
+        "title": "SaaS App & Product Development",
+        "summary": "Multi-tenant SaaS products engineered from MVP to scale—complete with subscriptions, auth, real-time analytics, and AI features."
+      },
+      {
+        "title": "Mobile App Development",
+        "summary": "High-performance iOS and Android mobile applications built with React Native, Flutter, Swift, and Kotlin."
+      },
       {
         "title": "Web Development",
         "summary": "Full-stack websites, WordPress builds, Wix experiences, and custom business platforms designed for speed, trust, and conversion."
@@ -428,27 +438,27 @@
   "home": {
     "operations": {
       "eyebrow": "The AI Revolution In Operations",
-      "title": "Transforming Business Operations with AI + Data Science.",
-      "description": "The shift to AI-native operations means moving away from slow, manual processes. We build custom AI automation, intelligent data pipelines, and bank-grade data security into your business—making it work faster, smarter, and scale effortlessly.",
+      "title": "Transforming Business with AI + Data",
+      "description": "Less manual work. More growth.",
       "legacyTag": "Legacy Model",
       "legacyStatus": "Slow & Expensive",
       "legacyTitle": "Traditional Manual Business Operations",
       "legacyDescription": "Standard operational setups relying on traditional human hours and fragmented tools.",
       "legacyPoints": [
         {
-          "label": "Manual & Repetitive Tasks",
+          "label": "Manual, repetitive tasks",
           "description": "Hours wasted every day on manual data entry, reporting, and routine tasks."
         },
         {
-          "label": "Slow Response Times",
+          "label": "Slow responses",
           "description": "Customer queries and lead follow-ups take hours or days to process."
         },
         {
-          "label": "Human Errors & Security Risks",
+          "label": "Human errors",
           "description": "Scattered client data without automated encryption or strict compliance."
         },
         {
-          "label": "High Overhead Costs",
+          "label": "High payroll costs",
           "description": "Scaling operations requires constantly hiring more workforce and expanding payroll."
         }
       ],
@@ -458,37 +468,37 @@
       "aiDescription": "Modern automated architecture designed to handle complex workflows with 24/7 reliability.",
       "aiPoints": [
         {
-          "label": "24/7 AI Automation",
+          "label": "24/7 automation",
           "description": "Custom AI workflows execute repetitive tasks, document handling, and lead processing instantly."
         },
         {
-          "label": "Data Science Intelligence",
+          "label": "Live data insights",
           "description": "Live real-time dashboards analyze trends and provide predictive insights for growth."
         },
         {
-          "label": "Enterprise Data Security",
+          "label": "Bank-grade security",
           "description": "Bank-grade encryption and location-based compliance keeping client data 100% safe."
         },
         {
-          "label": "10x Operational Leverage",
+          "label": "10x output, same team",
           "description": "Multiply business output and scale revenue without increasing overhead expenses."
         }
       ],
       "pillars": [
         {
           "category": "Automation",
-          "title": "AI Workflow Transformation",
-          "description": "We replace time-consuming manual work with smart AI pipelines that work continuously without human intervention or delay."
+          "title": "AI Workflows",
+          "description": "Work that runs itself."
         },
         {
           "category": "Data Science",
-          "title": "Predictive Growth Insights",
-          "description": "We structure your raw business data into clear, real-time analytics that guide executive decisions and eliminate guesswork."
+          "title": "Growth Insights",
+          "description": "Decisions backed by data."
         },
         {
-          "category": "Data Security",
-          "title": "Bank-Grade Compliance",
-          "description": "Your proprietary business data remains completely isolated and protected with encrypted AI pipelines and regulatory standards."
+          "category": "Security",
+          "title": "Bank-Grade Safety",
+          "description": "Your data stays protected."
         }
       ]
     },

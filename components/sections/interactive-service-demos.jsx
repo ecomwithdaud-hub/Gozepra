@@ -467,9 +467,42 @@ export function InteractiveServiceDemos() {
             </span>
           </h2>
 
-          <p className="mx-auto mt-3 max-w-3xl text-xs leading-relaxed text-slate-600 line-clamp-3 sm:mt-4 sm:text-lg sm:line-clamp-none">
-            Legacy 9-year agencies only show you slides and static text. At Zepra Tech, we let you test our actual live AI bots, examine generative search answer simulations, and run automated CRM pipelines before signing a contract.
+          <p className="mx-auto mt-3 max-w-2xl text-xs leading-relaxed text-slate-600 sm:mt-4 sm:text-lg">
+            See AI, search and CRM systems in action - no slides required.
           </p>
+
+          <div className="mt-6 grid grid-cols-1 gap-3 sm:mt-8 sm:grid-cols-3 sm:gap-4">
+            {[
+              {
+                label: "AI agents",
+                src: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85",
+              },
+              {
+                label: "Search insight",
+                src: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85",
+              },
+              {
+                label: "CRM automation",
+                src: "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85",
+              },
+            ].map((visual) => (
+              <div
+                key={visual.label}
+                className="group relative h-36 overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm sm:h-44"
+              >
+                <img
+                  src={visual.src}
+                  alt=""
+                  loading="lazy"
+                  className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-slate-950/10 to-transparent" />
+                <span className="absolute bottom-3 left-3 text-xs font-bold uppercase tracking-[0.18em] text-white">
+                  {visual.label}
+                </span>
+              </div>
+            ))}
+          </div>
 
           {/* Interactive Tab Switcher */}
           <div className="mt-5 grid grid-cols-2 gap-2 rounded-2xl border border-slate-200 bg-slate-100 p-2 shadow-sm backdrop-blur-xl sm:mt-8 sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-3 sm:rounded-full sm:p-2.5">

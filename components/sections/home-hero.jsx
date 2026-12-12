@@ -21,13 +21,13 @@ import { useLanguage } from "@/components/providers/language-provider";
 import { heroHighlights } from "@/lib/site";
 
 const capabilities = [
-  { name: "Next.js 15 App Router", icon: "⚡", tag: "Frontend" },
-  { name: "Shopify Plus E-Commerce", icon: "🛍️", tag: "Stores" },
-  { name: "Custom 24/7 AI Bots", icon: "🤖", tag: "Automation" },
-  { name: "Salesforce & RingCentral", icon: "☁️", tag: "CRM & Calls" },
-  { name: "Apollo & ZoomInfo Data", icon: "🎯", tag: "Lead Gen" },
-  { name: "Stripe Global Payments", icon: "💳", tag: "Fintech" },
-  { name: "Google Edge & SEO #1", icon: "🚀", tag: "Performance" },
+  { name: "Cloud-Native Software", icon: "☁️", tag: "Enterprise" },
+  { name: "Multi-Tenant SaaS Apps", icon: "🚀", tag: "Products" },
+  { name: "iOS & Android Mobile Apps", icon: "📱", tag: "Mobile" },
+  { name: "Autonomous 24/7 AI Agents", icon: "🤖", tag: "Automation" },
+  { name: "Next.js 15 & Web Portals", icon: "⚡", tag: "Web" },
+  { name: "AWS, Docker & Kubernetes", icon: "🛠️", tag: "CloudOps" },
+  { name: "Shopify & Global Payments", icon: "💳", tag: "Commerce" },
 ];
 
 const highlightIcons = [Layers3, Bot, Sparkles];
@@ -242,7 +242,7 @@ export function HomeHero() {
               data-cursor="LET'S GO"
               className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-blue-600 px-5 text-xs font-extrabold uppercase tracking-[0.14em] text-white shadow-soft transition-all duration-300 hover:bg-blue-700 hover:scale-105 sm:h-12 sm:w-auto sm:px-8 sm:text-sm"
             >
-              <span>{t("hero.projectCta") || "Start a Project"}</span>
+              <span>{t("hero.projectCta") || "Book a Consultation"}</span>
               <ArrowRight className="h-4 w-4 shrink-0" />
             </Link>
 

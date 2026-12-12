@@ -6,6 +6,7 @@ import {
   Instagram,
   Linkedin,
   Mail,
+  MessageCircle,
   Phone,
 } from "lucide-react";
 
@@ -33,13 +34,14 @@ const navigationGroups = [
   {
     title: "Services",
     links: [
-      { label: "Web Development", href: "/website-development" },
-      { label: "AI Automation", href: "/services#ai-agents-bots" },
+      { label: "Software Development", href: "/services/software-development" },
+      { label: "SaaS App & Product Development", href: "/services/saas-development" },
+      { label: "Mobile App Development", href: "/services/mobile-app-development" },
+      { label: "Web Development", href: "/services/web-development" },
+      { label: "AI Automation", href: "/services/ai-agents-bots" },
       { label: "Cold Outreaching", href: "/cold-outreaching" },
-      { label: "Mobile Apps", href: "/services" },
-      { label: "Cloud", href: "/services" },
-      { label: "UI/UX", href: "/services#graphic-design" },
-      { label: "Ecommerce", href: "/services#ecommerce-solutions" },
+      { label: "UI/UX & Graphic Design", href: "/services/graphic-design" },
+      { label: "Ecommerce", href: "/services/ecommerce-solutions" },
     ],
   },
   {
@@ -74,7 +76,6 @@ const navigationGroups = [
     title: "Company",
     links: [
       { label: "About Us", href: "/about" },
-      { label: "3D Virtual Office", href: "/virtual-office" },
       { label: "Portfolio & Case Studies", href: "/portfolio" },
       { label: "Careers", href: "/contact" },
       { label: "Contact Us", href: "/contact" },
@@ -179,11 +180,11 @@ export function SiteFooter() {
           <div className="max-w-sm">
             <Logo dark />
             <p className="mt-4 text-sm leading-7 text-slate-400">
-              {getTranslation("footer.tagline", "Empowering global businesses with high-performance Web Apps, AI Automation, and modern cloud architecture.")}
+              {getTranslation("footer.tagline", "Cloud-native software, SaaS products, mobile apps, and AI automation engineered for global businesses.")}
             </p>
           </div>
 
-          <div className="flex flex-col gap-3 text-sm text-slate-300 sm:flex-row sm:gap-6">
+          <div className="flex flex-col gap-3 text-sm text-slate-300 sm:flex-row sm:flex-wrap sm:gap-6">
             <a
               href={`mailto:${siteMeta.email}`}
               className="group inline-flex items-center gap-3 transition-colors duration-200 hover:text-cyan-300"
@@ -201,6 +202,17 @@ export function SiteFooter() {
                 <Phone className="h-4 w-4" />
               </span>
               {siteMeta.phone || "+1 (302) 469-4003"}
+            </a>
+            <a
+              href={`https://wa.me/${(siteMeta.phoneRaw || "+13024694003").replace(/[^0-9]/g, "")}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex items-center gap-3 transition-colors duration-200 hover:text-emerald-300"
+            >
+              <span className={contactIconWrap}>
+                <MessageCircle className="h-4 w-4" />
+              </span>
+              WhatsApp Direct
             </a>
           </div>
         </div>

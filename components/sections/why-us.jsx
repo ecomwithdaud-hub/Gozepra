@@ -34,8 +34,8 @@ export function WhyUs() {
     ? content.metrics
     : [
         { value: "50+", label: "Projects Delivered" },
-        { value: "30+", label: "Websites Launched" },
-        { value: "20+", label: "E-Commerce Stores Scaled" },
+        { value: "30+", label: "Software & Web Builds" },
+        { value: "20+", label: "SaaS & E-Commerce Systems" },
         { value: "PK + Global", label: "Built for Pakistan & International Clients" },
       ];
 
@@ -45,9 +45,9 @@ export function WhyUs() {
         {
           title: "Unified Delivery Stack",
           image: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80",
-          tag: "Web • Shopify • AI",
+          tag: "Software • SaaS • AI",
           description:
-            "Websites, Shopify e-commerce, AI automation, and graphic design under one roof.",
+            "Cloud-native software, SaaS apps, mobile apps, e-commerce, and AI automation under one roof.",
         },
         {
           title: "Secure & Scalable Infrastructure",
@@ -115,7 +115,7 @@ export function WhyUs() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-60 motion-reduce:animate-none" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
             </span>
-            {content?.chat || "Let's chat"}
+            {content?.chat || "Talk to us"}
             <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 motion-reduce:transition-none" />
           </Link>
         </header>

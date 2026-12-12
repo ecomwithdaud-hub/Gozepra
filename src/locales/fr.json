@@ -5,7 +5,6 @@
     "services": "Services",
     "portfolio": "Portfolio",
     "projects": "Projets",
-    "virtualOffice": "Bureau Virtuel 3D",
     "contact": "Contact",
     "portal": "Portail Agence",
     "viewServices": "Voir les services",
@@ -64,6 +63,18 @@
     "cta": "Lancer une discussion de projet",
     "agencyService": "Service d'agence",
     "items": [
+      {
+        "title": "Développement Logiciel",
+        "summary": "Logiciels cloud-native sur mesure, portails d'entreprise, API et systèmes critiques conçus pour la performance."
+      },
+      {
+        "title": "Développement SaaS & Produits",
+        "summary": "Produits SaaS multi-locataires du MVP à grande échelle avec abonnements, authentification et analytique temps réel."
+      },
+      {
+        "title": "Développement d'Applications Mobiles",
+        "summary": "Applications mobiles iOS et Android haute performance développées avec React Native, Flutter, Swift et Kotlin."
+      },
       {
         "title": "Développement Web",
         "summary": "Sites full-stack, builds WordPress, expériences Wix et plateformes sur mesure conçues pour la vitesse et la conversion."

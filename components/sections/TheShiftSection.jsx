@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import { BarChart3, ShieldCheck, Workflow } from "lucide-react";
 import { useLanguage } from "@/components/providers/language-provider";
 import { CyberCard } from "@/components/ui/CyberCard";
 
@@ -13,19 +14,19 @@ export function TheShiftSection() {
     ? content.legacyPoints
     : [
         {
-          label: "Manual & Repetitive Tasks",
+          label: "Manual, repetitive tasks",
           description: "Hours wasted every day on manual data entry, reporting, and routine tasks.",
         },
         {
-          label: "Slow Response Times",
+          label: "Slow responses",
           description: "Customer queries and lead follow-ups take hours or days to process.",
         },
         {
-          label: "Human Errors & Security Risks",
+          label: "Human errors",
           description: "Scattered client data without automated encryption or strict compliance.",
         },
         {
-          label: "High Overhead Costs",
+          label: "High payroll costs",
           description: "Scaling operations requires constantly hiring more workforce and expanding payroll.",
         },
       ];
@@ -34,19 +35,19 @@ export function TheShiftSection() {
     ? content.aiPoints
     : [
         {
-          label: "24/7 AI Automation",
+          label: "24/7 automation",
           description: "Custom AI workflows execute repetitive tasks, document handling, and lead processing instantly.",
         },
         {
-          label: "Data Science Intelligence",
+          label: "Live data insights",
           description: "Live real-time dashboards analyze trends and provide predictive insights for growth.",
         },
         {
-          label: "Enterprise Data Security",
+          label: "Bank-grade security",
           description: "Bank-grade encryption and location-based compliance keeping client data 100% safe.",
         },
         {
-          label: "10x Operational Leverage",
+          label: "10x output, same team",
           description: "Multiply business output and scale revenue without increasing overhead expenses.",
         },
       ];
@@ -56,18 +57,18 @@ export function TheShiftSection() {
     : [
         {
           category: "Automation",
-          title: "AI Workflow Transformation",
-          description: "We replace time-consuming manual work with smart AI pipelines that work continuously without human intervention or delay.",
+          title: "AI Workflows",
+          description: "Work that runs itself.",
         },
         {
           category: "Data Science",
-          title: "Predictive Growth Insights",
-          description: "We structure your raw business data into clear, real-time analytics that guide executive decisions and eliminate guesswork.",
+          title: "Growth Insights",
+          description: "Decisions backed by data.",
         },
         {
-          category: "Data Security",
-          title: "Bank-Grade Compliance",
-          description: "Your proprietary business data remains completely isolated and protected with encrypted AI pipelines and regulatory standards.",
+          category: "Security",
+          title: "Bank-Grade Safety",
+          description: "Your data stays protected.",
         },
       ];
 
@@ -82,7 +83,7 @@ export function TheShiftSection() {
       <div className="container relative mx-auto px-4">
         {/* Section Header */}
         <header className="mx-auto max-w-3xl text-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-700 shadow-sm sm:py-1.5">
+          <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-center text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-700 shadow-sm sm:py-1.5">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-70 motion-reduce:animate-none" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
@@ -90,10 +91,10 @@ export function TheShiftSection() {
             {content?.eyebrow || "THE AI REVOLUTION IN OPERATIONS"}
           </div>
           <h2 className="mt-3 font-display text-2xl font-semibold leading-tight text-slate-900 sm:mt-4 sm:text-4xl lg:text-5xl">
-            {content?.title || "Transforming Business Operations with AI + Data Science."}
+            {content?.title || "Transforming Business with AI + Data"}
           </h2>
-          <p className="mx-auto mt-2.5 max-w-2xl text-xs leading-relaxed text-slate-600 line-clamp-3 sm:mt-4 sm:text-base sm:leading-7 sm:line-clamp-none">
-            {content?.description || "The shift to AI-native operations means moving away from slow, manual processes. We build custom AI automation, intelligent data pipelines, and bank-grade data security into your business—making it work faster, smarter, and scale effortlessly."}
+          <p className="mx-auto mt-2.5 whitespace-nowrap text-sm font-medium text-slate-600 sm:mt-4 sm:text-base">
+            {content?.description || "Less manual work. More growth."}
           </p>
         </header>
 
@@ -109,32 +110,14 @@ export function TheShiftSection() {
                 </span>
                 <span className="hidden text-xs font-semibold text-rose-400 sm:inline">{content?.legacyStatus || "Slow & Expensive"}</span>
               </div>
-              <h3 className="mt-3 text-lg font-bold text-white sm:mt-4 sm:text-xl">
+              <h3 className="mt-3 break-words text-lg font-bold text-white sm:mt-4 sm:text-xl">
                 {content?.legacyTitle || "Traditional Manual Business Operations"}
               </h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-slate-400 sm:mt-2">
-                {content?.legacyDescription || "Standard operational setups relying on traditional human hours and fragmented tools."}
-              </p>
-
-              {/* Mobile: Visual Summary Badges to reduce scroll */}
-              <div className="mt-3 flex flex-wrap gap-1.5 sm:hidden">
-                <span className="rounded bg-rose-950/70 border border-rose-800/80 px-2 py-0.5 text-[9px] font-semibold text-rose-300">
-                  ✕ Manual Routine Tasks
-                </span>
-                <span className="rounded bg-rose-950/70 border border-rose-800/80 px-2 py-0.5 text-[9px] font-semibold text-rose-300">
-                  ✕ Slow Response (Days)
-                </span>
-                <span className="rounded bg-rose-950/70 border border-rose-800/80 px-2 py-0.5 text-[9px] font-semibold text-rose-300">
-                  ✕ Expanding Payroll Overhead
-                </span>
-              </div>
-
-              {/* Desktop: Detailed list */}
-              <ul className="mt-4 hidden space-y-2.5 text-xs text-slate-300 sm:mt-6 sm:block sm:space-y-4 sm:text-sm">
+              <ul className="mt-5 space-y-3 text-sm text-slate-300 sm:mt-6 sm:space-y-4 sm:text-base">
                 {legacyPointsList.map((point, index) => (
-                  <li key={index} className="flex items-start gap-2.5 sm:gap-3">
-                    <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-rose-950/60 text-rose-400 border border-rose-800/80 text-[10px] font-bold sm:h-5 sm:w-5 sm:text-xs">✕</span>
-                    <span><strong className="text-white">{point.label}:</strong> {point.description}</span>
+                  <li key={index} className="flex items-center gap-3">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-rose-950/60 text-lg font-bold text-rose-400 border border-rose-800/80 sm:h-9 sm:w-9">✕</span>
+                    <span className="font-medium text-white">{point.label}</span>
                   </li>
                 ))}
               </ul>
@@ -156,32 +139,14 @@ export function TheShiftSection() {
                 </span>
                 <span className="hidden text-xs font-semibold text-cyan-300 sm:inline">{content?.aiStatus || "Fast, Scalable & Secure"}</span>
               </div>
-              <h3 className="mt-3 text-lg font-bold text-white sm:mt-4 sm:text-xl">
+              <h3 className="mt-3 break-words text-lg font-bold text-white sm:mt-4 sm:text-xl">
                 {content?.aiTitle || "Intelligent AI + Data Science Operations"}
               </h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-slate-300 sm:mt-2">
-                {content?.aiDescription || "Modern automated architecture designed to handle complex workflows with 24/7 reliability."}
-              </p>
-
-              {/* Mobile: Visual Summary Badges */}
-              <div className="mt-3 flex flex-wrap gap-1.5 sm:hidden">
-                <span className="rounded bg-emerald-950/70 border border-emerald-800/80 px-2 py-0.5 text-[9px] font-semibold text-emerald-300">
-                  ✓ 24/7 AI Automation
-                </span>
-                <span className="rounded bg-emerald-950/70 border border-emerald-800/80 px-2 py-0.5 text-[9px] font-semibold text-emerald-300">
-                  ✓ Bank-Grade Encryption
-                </span>
-                <span className="rounded bg-emerald-950/70 border border-emerald-800/80 px-2 py-0.5 text-[9px] font-semibold text-emerald-300">
-                  ✓ 10x ROI & Output
-                </span>
-              </div>
-
-              {/* Desktop: Detailed list */}
-              <ul className="mt-4 hidden space-y-2.5 text-xs text-slate-200 sm:mt-6 sm:block sm:space-y-4 sm:text-sm">
+              <ul className="mt-5 space-y-3 text-sm text-slate-200 sm:mt-6 sm:space-y-4 sm:text-base">
                 {aiPointsList.map((point, index) => (
-                  <li key={index} className="flex items-start gap-2.5 sm:gap-3">
-                    <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-950/60 text-emerald-400 text-[10px] font-bold border border-emerald-800/80 sm:h-5 sm:w-5 sm:text-xs">✓</span>
-                    <span><strong className="text-white">{point.label}:</strong> {point.description}</span>
+                  <li key={index} className="flex items-center gap-3">
+                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-emerald-950/60 text-lg font-bold text-emerald-400 border border-emerald-800/80 sm:h-9 sm:w-9">✓</span>
+                    <span className="font-medium text-white">{point.label}</span>
                   </li>
                 ))}
               </ul>
@@ -190,23 +155,29 @@ export function TheShiftSection() {
 
         </div>
 
-        {/* 3 Core AI Value Pillars Below - 3 Columns Horizontal Grid on Mobile & Desktop */}
-        <div className="mt-6 grid grid-cols-3 gap-2 sm:mt-8 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {pillarsList.map((pillar, index) => (
-            <CyberCard key={index} className="flex h-full flex-col justify-between rounded-xl border border-slate-800 bg-[#070f24] p-2.5 text-white shadow-xl shadow-slate-950/20 backdrop-blur-md transition-all hover:border-cyan-400/50 sm:rounded-2xl sm:p-6">
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:grid-cols-3 sm:gap-5">
+          {pillarsList.map((pillar, index) => {
+            const icons = [Workflow, BarChart3, ShieldCheck];
+            const Icon = icons[index] || Workflow;
+            return (
+            <CyberCard key={index} className="flex h-full flex-col justify-between rounded-2xl border border-slate-800 bg-[#070f24] p-6 text-white shadow-xl shadow-slate-950/20 backdrop-blur-md transition-all hover:border-cyan-400/50 sm:p-7">
               <div>
-                <span className="inline-block rounded-md border border-cyan-500/30 bg-cyan-950/50 px-1.5 py-0.5 text-[8px] font-bold text-cyan-300 sm:rounded-lg sm:px-3 sm:py-1 sm:text-xs">
+                <div className="flex h-14 w-14 items-center justify-center rounded-2xl border border-cyan-500/30 bg-cyan-950/50 text-cyan-300 transition-transform duration-300 group-hover:scale-110 group-hover:text-cyan-200">
+                  <Icon aria-hidden="true" className="h-7 w-7" />
+                </div>
+                <span className="mt-5 inline-block rounded-lg border border-cyan-500/30 bg-cyan-950/50 px-3 py-1 text-xs font-bold text-cyan-300">
                   {pillar.category}
                 </span>
-                <h4 className="mt-2 font-display text-[11px] font-bold leading-tight text-white sm:mt-4 sm:text-base">
+                <h4 className="mt-4 font-display text-lg font-bold leading-tight text-white sm:text-xl">
                   {pillar.title}
                 </h4>
-                <p className="mt-1 text-[9px] leading-snug text-slate-300 line-clamp-3 sm:mt-2 sm:text-xs sm:leading-relaxed sm:line-clamp-none">
+                <p className="mt-2 text-sm leading-relaxed text-slate-300">
                   {pillar.description}
                 </p>
               </div>
             </CyberCard>
-          ))}
+            );
+          })}
         </div>
 
       </div>

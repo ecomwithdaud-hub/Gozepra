@@ -5,9 +5,9 @@ import { AeoStructuredAnswers } from "@/components/sections/aeo-structured-answe
 import { ContactSection } from "@/components/sections/contact-section";
 
 export const metadata = {
-  title: "About Us | Our Story Under Mr. Daud Lashari & Engineering Standards",
+  title: "About Zepra Tech | Cloud-Native Software & AI Engineering",
   description:
-    "Discover the story behind Zepra Tech under the supervision of Founder & CEO Mr. Muhammad Daud Ali Lashari and our core engineering team. Explore our transformation benchmark, technical standards, and ROI calculator.",
+    "Discover Zepra Tech under Founder & CEO Mr. Muhammad Daud Ali Lashari—engineering cloud-native software, SaaS products, mobile apps, and AI automation worldwide.",
 };
 
 export default function AboutPage() {
@@ -18,29 +18,6 @@ export default function AboutPage() {
 
       {/* Interactive Transformation Benchmark Slider */}
       <BeforeAfterSlider />
-
-      {/* Scope, Timeline & ROI Estimator Dedicated Page Link */}
-      <section className="border-t border-slate-200 bg-slate-50 py-14">
-        <div className="container mx-auto max-w-5xl px-4 text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.3em] text-blue-600">
-            Interactive Cost &amp; Timeline Calculator
-          </p>
-          <h2 className="mt-2 font-display text-2xl font-bold text-slate-900 sm:text-3xl">
-            Want to Calculate Your Project Scope &amp; ROI?
-          </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-sm text-slate-600">
-            Configure your target platform, compute infrastructure, and delivery velocity on our dedicated calculator page with transparent timelines and fixed sprint pricing.
-          </p>
-          <div className="mt-6">
-            <a
-              href="/roi-estimator"
-              className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 text-xs font-bold uppercase tracking-wider text-white shadow-md shadow-blue-500/20 hover:bg-blue-700 hover:scale-105 transition-all"
-            >
-              <span>Launch Dedicated ROI &amp; Scope Calculator</span>
-            </a>
-          </div>
-        </div>
-      </section>
 
       {/* Disqualification Manifesto & Written Guarantees */}
       <DisqualificationManifesto />
