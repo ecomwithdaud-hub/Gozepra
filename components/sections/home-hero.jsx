@@ -25,9 +25,9 @@ const capabilities = [
   { name: "Multi-Tenant SaaS Apps", icon: "🚀", tag: "Products" },
   { name: "iOS & Android Mobile Apps", icon: "📱", tag: "Mobile" },
   { name: "Autonomous 24/7 AI Agents", icon: "🤖", tag: "Automation" },
-  { name: "Next.js 15 & Web Portals", icon: "⚡", tag: "Web" },
+  { name: "Digital Marketing & SEO", icon: "📈", tag: "Growth" },
+  { name: "Full-Stack Development", icon: "⚡", tag: "Web & APIs" },
   { name: "AWS, Docker & Kubernetes", icon: "🛠️", tag: "CloudOps" },
-  { name: "Shopify & Global Payments", icon: "💳", tag: "Commerce" },
 ];
 
 const highlightIcons = [Layers3, Bot, Sparkles];

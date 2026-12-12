@@ -180,7 +180,7 @@ export function SiteFooter() {
           <div className="max-w-sm">
             <Logo dark />
             <p className="mt-4 text-sm leading-7 text-slate-400">
-              {getTranslation("footer.tagline", "Cloud-native software, SaaS products, mobile apps, and AI automation engineered for global businesses.")}
+              {getTranslation("footer.tagline", "Cloud-native software, SaaS, mobile apps, AI automation, digital marketing & development.")}
             </p>
           </div>
 

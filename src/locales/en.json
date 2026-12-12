@@ -19,10 +19,10 @@
     "thumbnailDesigningDescription": "YouTube thumbnail concepts, bold covers, and visual storytelling layouts."
   },
   "hero": {
-    "eyebrow": "Cloud-native software, SaaS, mobile apps & AI automation",
-    "titleLead": "Cloud-native software, SaaS, mobile apps &",
-    "titleAccent": "AI automation.",
-    "description": "We engineer scalable custom software, SaaS products, mobile apps, and autonomous AI workflows that replace manual work and accelerate growth.",
+    "eyebrow": "Cloud-native software, SaaS, mobile apps, AI automation & digital marketing",
+    "titleLead": "Cloud-native software, SaaS, mobile apps, AI automation,",
+    "titleAccent": "digital marketing & development.",
+    "description": "We engineer scalable custom software, SaaS products, mobile apps, autonomous AI workflows, and digital marketing systems that replace manual work and accelerate growth.",
     "projectCta": "Talk through your project",
     "capabilitiesCta": "Explore capabilities",
     "ownership": "Clear ownership",
@@ -39,8 +39,9 @@
       "SaaS Products",
       "Mobile Apps",
       "AI Automation",
-      "Cloud & DevOps",
-      "E-Commerce"
+      "Digital Marketing",
+      "Web Development",
+      "Cloud & DevOps"
     ],
     "highlights": [
       {
@@ -59,7 +60,7 @@
   },
   "services": {
     "eyebrow": "Services",
-    "title": "Cloud-native software, SaaS, mobile & AI engineering under one roof.",
+    "title": "Cloud-native software, SaaS, mobile apps, AI automation, digital marketing & development.",
     "cta": "Start a project discussion",
     "agencyService": "Agency service",
     "items": [
@@ -287,7 +288,7 @@
     ]
   },
   "footer": {
-    "tagline": "Where ideas turn into impact.",
+    "tagline": "Cloud-native software, SaaS, mobile apps, AI automation, digital marketing & development.",
     "services": "Services",
     "solutions": "Solutions",
     "products": "Products / Tech Stack",

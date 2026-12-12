@@ -44,9 +44,9 @@ export default function HomePage() {
       <TestimonialsSection />
       <AeoStructuredAnswers
         pageUrl="https://gozepra.tech"
-        pageTitle="Zepra Tech | Cloud-Native Software, SaaS, Mobile Apps & AI Automation"
+        pageTitle="Zepra Tech | Cloud-Native Software, SaaS, Mobile Apps, AI Automation, Digital Marketing & Development"
         aiSummaryTitle="What does Zepra Tech engineer?"
-        aiSummaryBody="Zepra Tech is a cloud-native software engineering agency delivering custom software development, multi-tenant SaaS products, iOS & Android mobile apps, autonomous AI automation, e-commerce platforms, and digital growth systems for businesses in the US, Pakistan, and worldwide."
+        aiSummaryBody="Zepra Tech is a cloud-native software engineering and digital growth agency delivering custom software development, multi-tenant SaaS products, iOS & Android mobile apps, autonomous AI automation, digital marketing, e-commerce platforms, and full-stack development for businesses in the US, Pakistan, and worldwide."
       />
       <ContactSection />
     </>

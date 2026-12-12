@@ -14,7 +14,7 @@ export function SiteShell({ children }) {
         <div className="container mx-auto flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-center text-[11px] sm:text-xs">
           <span className="inline-flex items-center gap-1.5 font-semibold text-slate-200">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            <strong className="font-bold text-white">Zepra Tech:</strong> Cloud-native software, SaaS, mobile apps &amp; AI automation.
+            <strong className="font-bold text-white">Zepra Tech:</strong> Cloud-native software, SaaS, mobile apps, AI automation, digital marketing &amp; development.
           </span>
           <Link
             href="/contact"
