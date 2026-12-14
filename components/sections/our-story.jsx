@@ -56,7 +56,7 @@ const impactStats = [
 
 export function OurStory() {
   return (
-    <section className="relative isolate overflow-hidden bg-white border-b border-slate-200 pt-28 pb-20 text-slate-900 sm:pt-36 sm:pb-28">
+    <section className="relative isolate overflow-hidden bg-white border-b border-slate-200 py-16 text-slate-900 sm:py-24">
       {/* Background ambient lighting */}
       <div
         aria-hidden="true"
