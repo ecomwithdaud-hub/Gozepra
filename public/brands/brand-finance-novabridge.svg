@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="NovaBridge Capital logo">
+      <rect x="10" y="29" width="6" height="13" rx="1.5" fill="#34D399"/>
+      <rect x="20" y="21" width="6" height="21" rx="1.5" fill="#10B981"/>
+      <rect x="30" y="13" width="6" height="29" rx="1.5" fill="#047857"/>
+      <text x="47" y="27" font-family="Georgia,serif" font-size="16" font-weight="700" fill="#064E3B">NovaBridge</text>
+      <text x="47" y="41" font-family="system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0.16em" fill="#059669">CAPITAL GROUP</text>
+    </svg>

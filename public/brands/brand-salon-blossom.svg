@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="Blossom Nail and Spa logo">
+      <circle cx="25" cy="17" r="6" fill="#FB7185"/>
+      <circle cx="35" cy="25" r="6" fill="#F43F5E"/>
+      <circle cx="31" cy="36" r="6" fill="#FB7185"/>
+      <circle cx="19" cy="36" r="6" fill="#F43F5E"/>
+      <circle cx="15" cy="25" r="6" fill="#FB7185"/>
+      <circle cx="25" cy="27" r="4.5" fill="#FDE047"/>
+      <text x="49" y="27" font-family="system-ui,sans-serif" font-size="16.5" font-weight="700" fill="#0F172A">Blossom</text>
+      <text x="49" y="41" font-family="system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0.14em" fill="#E11D48">NAIL &amp; BEAUTY BAR</text>
+    </svg>

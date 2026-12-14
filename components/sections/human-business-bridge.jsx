@@ -33,6 +33,8 @@ import {
 import { cn } from "@/lib/utils";
 import { TiltCard } from "@/components/ui/TiltCard";
 import { siteMeta } from "@/lib/site";
+import { TrustedByMarquee } from "@/components/sections/trusted-by-marquee";
+import { TechStackMarquee } from "@/components/sections/tech-stack-marquee";
 
 // Industry Profiles tailored to real-world clients
 const INDUSTRY_PROFILES = [
@@ -335,7 +337,8 @@ export function HumanBusinessBridge() {
   const [mode, setMode] = useState("plain"); // 'plain' or 'technical'
 
   return (
-    <section className="relative overflow-hidden bg-slate-50 py-12 text-slate-900 border-t border-slate-200 sm:py-20 lg:py-28">
+    <>
+    <section className="relative overflow-hidden bg-slate-50 py-12 text-slate-900 border-t border-slate-200 sm:py-20 lg:py-24">
       {/* Ambient background glow */}
       <div
         aria-hidden="true"
@@ -564,11 +567,18 @@ export function HumanBusinessBridge() {
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        {/* ============================================================== */}
-        {/* 4 PLAIN ENGLISH CORE SERVICES */}
-        {/* ============================================================== */}
-        <div className="mt-10 sm:mt-24">
+    {/* TRUSTED BY 35+ BUSINESSES MARQUEE (Placed right before What We Actually Solve For You) */}
+    <TrustedByMarquee />
+
+    {/* ============================================================== */}
+    {/* WHAT WE ACTUALLY SOLVE FOR YOU */}
+    {/* ============================================================== */}
+    <section className="relative overflow-hidden border-t border-slate-200 bg-slate-50 py-12 text-slate-900 sm:py-20">
+      <div className="container relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div>
           <div className="mx-auto max-w-3xl text-center">
             <p className="text-xs font-bold uppercase tracking-[0.3em] text-blue-600">
               Everything Under One Roof
@@ -657,11 +667,18 @@ export function HumanBusinessBridge() {
             })}
           </div>
         </div>
+      </div>
+    </section>
 
-        {/* ============================================================== */}
-        {/* 3-STEP "HOW IT WORKS" ROADMAP (DISPELLING TECH FEAR) */}
-        {/* ============================================================== */}
-        <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:mt-24 sm:rounded-3xl sm:p-12">
+    {/* OUR TECH STACK MARQUEE (Placed immediately after What We Actually Solve For You) */}
+    <TechStackMarquee />
+
+    {/* ============================================================== */}
+    {/* 3-STEP "HOW IT WORKS" ROADMAP (DISPELLING TECH FEAR) */}
+    {/* ============================================================== */}
+    <section className="relative overflow-hidden border-t border-slate-200 bg-slate-50 py-12 text-slate-900 sm:py-20">
+      <div className="container relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm sm:rounded-3xl sm:p-12">
           <div className="mx-auto max-w-3xl text-center">
             <span className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1 text-xs font-bold uppercase tracking-widest text-blue-700">
               <Clock className="h-3.5 w-3.5" />
@@ -755,5 +772,6 @@ export function HumanBusinessBridge() {
         </div>
       </div>
     </section>
+    </>
   );
 }

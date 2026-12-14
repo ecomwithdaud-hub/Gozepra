@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="ApexSteel Works logo">
+      <rect x="8" y="10" width="34" height="36" rx="4" fill="#334155"/>
+      <path d="M14 16h22v5h-8v14h8v5H14v-5h8V21h-8v-5z" fill="#38BDF8"/>
+      <text x="50" y="27" font-family="system-ui,sans-serif" font-size="16" font-weight="900" fill="#0F172A">APEX<tspan fill="#0284C7">STEEL</tspan></text>
+      <text x="50" y="41" font-family="monospace" font-size="10.5" font-weight="700" fill="#475569">INDUSTRIAL WORKS</text>
+    </svg>

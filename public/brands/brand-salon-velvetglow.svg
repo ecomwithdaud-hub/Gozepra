@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="VelvetGlow Salon logo">
+      <path d="M25 12c4 7 4 15 0 24-4-9-4-17 0-24z" fill="#DB2777"/>
+      <path d="M25 36c6-5 12-7 16-5-3 7-9 10-16 5z" fill="#F472B6"/>
+      <path d="M25 36c-6-5-12-7-16-5 3 7 9 10 16 5z" fill="#F472B6"/>
+      <text x="50" y="27" font-family="Georgia,serif" font-size="17" font-style="italic" font-weight="700" fill="#831843">VelvetGlow</text>
+      <text x="50" y="41" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.2em" fill="#DB2777">HAIR &amp; BEAUTY</text>
+    </svg>

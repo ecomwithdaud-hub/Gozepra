@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 48" role="img" aria-label="LoomCraft Mills logo">
-  <rect x="2" y="6" width="40" height="36" rx="10" fill="#0284C7" fill-opacity="0.12"/>
-  <path d="M12 18h20M12 26h20M12 34h20M16 14v24M24 14v24M32 14v24" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round"/>
-  <text x="50" y="25" font-family="system-ui,-apple-system,sans-serif" font-size="15" font-weight="800" fill="#0F172A">LoomCraft Mills</text>
-  <text x="50" y="38" font-family="system-ui,-apple-system,sans-serif" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#0284C7">TEXTILE</text>
-</svg>

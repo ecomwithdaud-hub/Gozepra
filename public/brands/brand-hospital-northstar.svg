@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="NorthStar Heart Center logo">
+      <circle cx="25" cy="28" r="19" fill="#0D9488"/>
+      <path d="M10 29h8l4-10 5 19 4-12 3 3h10" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="52" y="26" font-family="system-ui,sans-serif" font-size="16" font-weight="800" fill="#0F172A">NorthStar</text>
+      <text x="52" y="41" font-family="system-ui,sans-serif" font-size="10.5" font-weight="600" fill="#0D9488">Heart &amp; Vascular</text>
+    </svg>

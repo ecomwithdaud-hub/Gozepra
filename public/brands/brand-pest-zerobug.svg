@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="ZeroBug Pro logo">
+      <circle cx="24" cy="28" r="16" fill="#1E293B"/>
+      <path d="M26 14l-9 15h8l-3 13 11-16h-8l1-12z" fill="#FACC15"/>
+      <text x="48" y="27" font-family="system-ui,sans-serif" font-size="16.5" font-weight="900" fill="#0F172A">ZERO<tspan fill="#DC2626">BUG</tspan></text>
+      <text x="48" y="41" font-family="system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="0.14em" fill="#64748B">PRO PEST SERVICES</text>
+    </svg>

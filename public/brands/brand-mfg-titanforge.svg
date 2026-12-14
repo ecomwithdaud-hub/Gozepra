@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="TitanForge Manufacturing logo">
+      <polygon points="24,7 41,17 41,39 24,49 7,39 7,17" fill="#EA580C"/>
+      <path d="M15 22h18v5h-6v12h-6V27h-6v-5z" fill="#FFFFFF"/>
+      <text x="50" y="27" font-family="Impact,system-ui,sans-serif" font-size="18" letter-spacing="0.06em" fill="#1E293B">TITANFORGE</text>
+      <text x="50" y="41" font-family="system-ui,sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.16em" fill="#EA580C">MANUFACTURING CO.</text>
+    </svg>

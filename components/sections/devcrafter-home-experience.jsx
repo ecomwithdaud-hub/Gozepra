@@ -4,8 +4,6 @@ import { useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { TiltCard } from "@/components/ui/TiltCard";
-import { CLIENT_LOGOS } from "@/lib/clientLogos";
-import { TechStackMarquee } from "@/components/sections/tech-stack-marquee";
 
 const manifestoTabs = [
   {
@@ -107,7 +105,6 @@ export function DevCrafterHomeExperience() {
   const ctaGlowRef = useRef(null);
 
   const activeService = signatureServices[activeServiceIdx] || signatureServices[0];
-  const trustedLoop = [...CLIENT_LOGOS, ...CLIENT_LOGOS];
 
   const handleCtaMouseMove = (e) => {
     if (!ctaRef.current || !ctaGlowRef.current) return;
@@ -127,46 +124,8 @@ export function DevCrafterHomeExperience() {
 
   return (
     <div className="bg-white text-slate-900">
-      {/* 1. Trusted By Continuous Full-Color Infinite Marquee */}
-      <section className="overflow-hidden border-y border-slate-200 bg-slate-50 py-8 sm:py-12">
-        <div className="container">
-          <p className="text-center text-[10px] font-bold uppercase tracking-[0.25em] text-slate-500 sm:text-xs sm:tracking-[0.35em]">
-            Trusted by Forward-Looking Teams &amp; Industry Leaders
-          </p>
-        </div>
-
-        <div className="relative mx-auto mt-6 max-w-[100vw] overflow-hidden">
-          {/* Soft Fade Edges */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-slate-50 via-slate-50/85 to-transparent sm:w-28"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-slate-50 via-slate-50/85 to-transparent sm:w-28"
-          />
-
-          <div className="flex overflow-hidden py-2">
-            <div className="flex w-max shrink-0 items-center gap-4 pr-4 animate-marquee-left [animation-duration:48s] motion-reduce:[animation-play-state:paused]">
-              {trustedLoop.map((brand, idx) => (
-                <div
-                  key={`${brand.name}-${idx}`}
-                  className="flex h-[74px] w-[176px] shrink-0 items-center justify-center rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm sm:h-[84px] sm:w-[196px]"
-                >
-                  <img
-                    src={brand.logo}
-                    alt={`${brand.name} logo`}
-                    className="max-h-11 w-full max-w-[148px] object-contain"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 2. Engineering Philosophy Statement + Interactive Mission / Vision / Value Tabs */}
-      <section className="relative overflow-hidden py-12 sm:py-20">
+      {/* 1. Engineering Philosophy Statement + Interactive Mission / Vision / Value Tabs */}
+      <section className="relative overflow-hidden border-t border-slate-200 py-12 sm:py-20">
         <div className="container">
           <div className="mb-8 max-w-6xl sm:mb-16">
             <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.28em] text-blue-600 sm:mb-4 sm:text-xs sm:tracking-[0.38em]">
@@ -434,10 +393,7 @@ export function DevCrafterHomeExperience() {
         </div>
       </section>
 
-      {/* 4. Our Tech Stack Two-Row Rolling Marquee (directly under Skills section) */}
-      <TechStackMarquee />
-
-      {/* 5. Closing Portfolio & Consultation Teaser Banner */}
+      {/* Closing Portfolio & Consultation Teaser Banner */}
       <section
         ref={ctaRef}
         onMouseMove={handleCtaMouseMove}

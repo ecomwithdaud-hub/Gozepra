@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="TermiBlock Defense logo">
+      <polygon points="24,8 39,17 39,37 24,46 9,37 9,17" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+      <circle cx="24" cy="27" r="7" stroke="#DC2626" stroke-width="2.5" fill="none"/>
+      <path d="M24 16v22M13 27h22" stroke="#DC2626" stroke-width="2"/>
+      <text x="48" y="27" font-family="Impact,system-ui,sans-serif" font-size="17.5" letter-spacing="0.05em" fill="#1E293B">TERMIBLOCK</text>
+      <text x="48" y="41" font-family="system-ui,sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.14em" fill="#D97706">TERMITE &amp; PEST</text>
+    </svg>
