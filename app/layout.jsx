@@ -35,6 +35,11 @@ export const metadata = {
     "ecommerce development",
   ],
   applicationName: siteMeta.name,
+  icons: {
+    icon: "/icon.png",
+    shortcut: "/icon.png",
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     title: siteMeta.title,
     description: siteMeta.description,
