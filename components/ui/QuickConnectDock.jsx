@@ -33,33 +33,6 @@ export function QuickConnectDock() {
     "Hi Zepra Tech! I'd like to discuss a project."
   )}`;
 
-  const options = [
-    {
-      label: "Contact Call",
-      sub: "+1 (302) 469-4003",
-      href: "tel:+13024694003",
-      icon: Phone,
-      iconStyle: "bg-blue-600 text-white",
-      newTab: false,
-    },
-    {
-      label: "Contact / WhatsApp (PK)",
-      sub: "+92 320 4154156",
-      href: pkWhatsappHref,
-      icon: MessageCircle,
-      iconStyle: "bg-emerald-600 text-white",
-      newTab: true,
-    },
-    {
-      label: "Reach Us (Email)",
-      sub: siteMeta.email || "info@gozepra.tech",
-      href: `mailto:${siteMeta.email || "info@gozepra.tech"}`,
-      icon: Mail,
-      iconStyle: "bg-slate-900 text-white",
-      newTab: false,
-    },
-  ];
-
   return (
     <div
       ref={dockRef}
@@ -90,35 +63,75 @@ export function QuickConnectDock() {
           </div>
 
           <div className="mt-3 space-y-2">
-            {options.map((item) => {
-              const Icon = item.icon;
-              return (
-                <a
-                  key={item.label}
-                  href={item.href}
-                  {...(item.newTab
-                    ? { target: "_blank", rel: "noopener noreferrer" }
-                    : {})}
-                  data-cursor="CONNECT"
-                  onClick={() => setOpen(false)}
-                  className="group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-slate-50/80 p-2.5 transition-all hover:border-blue-400 hover:bg-blue-50/60"
-                >
-                  <span
-                    className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl shadow-sm ${item.iconStyle}`}
-                  >
-                    <Icon className="h-4 w-4" />
-                  </span>
-                  <div className="min-w-0 flex-1">
-                    <div className="truncate text-xs font-bold text-slate-900 group-hover:text-blue-600">
-                      {item.label}
-                    </div>
-                    <div className="truncate text-[11px] font-medium text-slate-600">
-                      {item.sub}
-                    </div>
+            {/* Option 1: Contact Call (US & Pakistan) */}
+            <div className="rounded-2xl border border-slate-200/90 bg-slate-50/80 p-2.5">
+              <div className="flex items-center gap-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm">
+                  <Phone className="h-4 w-4" />
+                </span>
+                <div className="min-w-0 flex-1">
+                  <div className="text-xs font-bold text-slate-900">Contact Call</div>
+                  <div className="mt-0.5 flex flex-col gap-0.5 text-[11px] font-medium">
+                    <a
+                      href="tel:+13024694003"
+                      onClick={() => setOpen(false)}
+                      className="text-slate-700 hover:text-blue-600 hover:underline"
+                    >
+                      US: +1 (302) 469-4003
+                    </a>
+                    <a
+                      href="tel:+923204154156"
+                      onClick={() => setOpen(false)}
+                      className="text-slate-700 hover:text-blue-600 hover:underline"
+                    >
+                      Pakistan: +92 320 4154156
+                    </a>
                   </div>
-                </a>
-              );
-            })}
+                </div>
+              </div>
+            </div>
+
+            {/* Option 2: Contact / WhatsApp (PK) */}
+            <a
+              href={pkWhatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor="WHATSAPP"
+              onClick={() => setOpen(false)}
+              className="group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-slate-50/80 p-2.5 transition-all hover:border-emerald-400 hover:bg-emerald-50/60"
+            >
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-white shadow-sm">
+                <MessageCircle className="h-4 w-4" />
+              </span>
+              <div className="min-w-0 flex-1">
+                <div className="truncate text-xs font-bold text-slate-900 group-hover:text-emerald-700">
+                  Contact / WhatsApp (PK)
+                </div>
+                <div className="truncate text-[11px] font-medium text-slate-600">
+                  +92 320 4154156
+                </div>
+              </div>
+            </a>
+
+            {/* Option 3: Reach Us (Email) */}
+            <a
+              href={`mailto:${siteMeta.email || "info@gozepra.tech"}`}
+              data-cursor="EMAIL"
+              onClick={() => setOpen(false)}
+              className="group flex items-center gap-3 rounded-2xl border border-slate-200/90 bg-slate-50/80 p-2.5 transition-all hover:border-blue-400 hover:bg-blue-50/60"
+            >
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-slate-900 text-white shadow-sm">
+                <Mail className="h-4 w-4" />
+              </span>
+              <div className="min-w-0 flex-1">
+                <div className="truncate text-xs font-bold text-slate-900 group-hover:text-blue-600">
+                  Reach Us (Email)
+                </div>
+                <div className="truncate text-[11px] font-medium text-slate-600">
+                  {siteMeta.email || "info@gozepra.tech"}
+                </div>
+              </div>
+            </a>
           </div>
         </div>
       ) : null}

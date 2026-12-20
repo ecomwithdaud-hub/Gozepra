@@ -184,10 +184,10 @@ export function SiteFooter() {
             </p>
           </div>
 
-          <div className="flex flex-col gap-3 text-sm text-slate-300 sm:flex-row sm:flex-wrap sm:gap-6">
+          <div className="flex flex-col gap-3 text-sm text-slate-300 sm:flex-row sm:flex-wrap sm:gap-5">
             <a
               href={`mailto:${siteMeta.email}`}
-              className="group inline-flex items-center gap-3 transition-colors duration-200 hover:text-cyan-300"
+              className="group inline-flex items-center gap-2.5 transition-colors duration-200 hover:text-cyan-300"
             >
               <span className={contactIconWrap}>
                 <Mail className="h-4 w-4" />
@@ -196,7 +196,7 @@ export function SiteFooter() {
             </a>
             <a
               href={`tel:${siteMeta.phoneRaw || "+13024694003"}`}
-              className="group inline-flex items-center gap-3 transition-colors duration-200 hover:text-cyan-300"
+              className="group inline-flex items-center gap-2.5 transition-colors duration-200 hover:text-cyan-300"
             >
               <span className={contactIconWrap}>
                 <Phone className="h-4 w-4" />
@@ -204,15 +204,24 @@ export function SiteFooter() {
               {siteMeta.phone || "+1 (302) 469-4003"}
             </a>
             <a
-              href={`https://wa.me/${(siteMeta.phoneRaw || "+13024694003").replace(/[^0-9]/g, "")}`}
+              href={`tel:${siteMeta.phonePkRaw || "+923204154156"}`}
+              className="group inline-flex items-center gap-2.5 transition-colors duration-200 hover:text-cyan-300"
+            >
+              <span className={contactIconWrap}>
+                <Phone className="h-4 w-4" />
+              </span>
+              PK: {siteMeta.phonePk || "+92 320 4154156"}
+            </a>
+            <a
+              href={`https://wa.me/923204154156?text=${encodeURIComponent("Hi Zepra Tech! I'd like to discuss a project.")}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3 transition-colors duration-200 hover:text-emerald-300"
+              className="group inline-flex items-center gap-2.5 transition-colors duration-200 hover:text-emerald-300"
             >
               <span className={contactIconWrap}>
                 <MessageCircle className="h-4 w-4" />
               </span>
-              WhatsApp Direct
+              WhatsApp (PK): {siteMeta.phonePk || "+92 320 4154156"}
             </a>
           </div>
         </div>

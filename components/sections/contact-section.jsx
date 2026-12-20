@@ -77,9 +77,15 @@ export function ContactSection({ showHeader = true }) {
                 />
                 <InfoRow
                   icon={<Phone className="h-5 w-5" />}
-                  label="Direct Line"
+                  label="US Direct Call"
                   href={`tel:${siteMeta.phoneRaw || "+13024694003"}`}
                   value={siteMeta.phone || "+1 (302) 469-4003"}
+                />
+                <InfoRow
+                  icon={<Phone className="h-5 w-5" />}
+                  label="Pakistan Call / WhatsApp"
+                  href={`https://wa.me/923204154156?text=${encodeURIComponent("Hi Zepra Tech! I'd like to discuss a project.")}`}
+                  value={siteMeta.phonePk || "+92 320 4154156"}
                 />
               </div>
 
