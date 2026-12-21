@@ -25,7 +25,7 @@ export function TrustedByMarquee() {
     >
       <div className="container">
         <p className="text-center text-[10px] font-bold uppercase tracking-[0.25em] text-slate-500 sm:text-xs sm:tracking-[0.35em]">
-          Trusted by Forward-Looking Teams &amp; Industry Leaders Across 35+ Businesses
+          Industries &amp; Businesses We Build For (Selected Clients &amp; Sample Marks)
         </p>
       </div>
 

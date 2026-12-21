@@ -47,11 +47,20 @@ export const metadata = {
     siteName: siteMeta.name,
     locale: "en_PK",
     type: "website",
+    images: [
+      {
+        url: "/assets/img/og-share.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Zep waving from Zepra Tech",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: siteMeta.title,
     description: siteMeta.description,
+    images: ["/assets/img/og-share.jpg"],
   },
 };
 

@@ -35,6 +35,7 @@ import { TiltCard } from "@/components/ui/TiltCard";
 import { siteMeta } from "@/lib/site";
 import { TrustedByMarquee } from "@/components/sections/trusted-by-marquee";
 import { TechStackMarquee } from "@/components/sections/tech-stack-marquee";
+import { CharacterGuide } from "@/components/playful/CharacterGuide";
 
 // Industry Profiles tailored to real-world clients
 const INDUSTRY_PROFILES = [
@@ -190,8 +191,60 @@ const INDUSTRY_PROFILES = [
       "Full GitHub source code ownership with zero proprietary lock-in",
     ],
     liveDemos: [
-      { name: "24 Live US Web Demos", demoUrl: "/portfolio#web-demos" },
+      { name: "28 Sample Industry Demos", demoUrl: "/portfolio#web-demos" },
       { name: "Enterprise Architecture Studies", demoUrl: "/case-studies" },
+    ],
+  },
+  {
+    id: "schools",
+    name: "Schools and Education",
+    shortTitle: "Schools & Education",
+    microTag: "Admissions, Fees, Apps",
+    subtitle: "Schools, Colleges, Academies & Coaching",
+    icon: Building2,
+    image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=80",
+    badge: "Built for Schools",
+    color: "from-emerald-500/20 to-teal-500/20",
+    border: "border-emerald-500/30",
+    accent: "text-emerald-400",
+    headline: "Replace paper files and fee registers with one simple school system.",
+    plainExplanation:
+      "Parents should not have to call the office at 9 PM to ask about admissions or fee slips. We build clean school websites, parent and teacher mobile apps, attendance and fee tracking, enquiry chatbots, and fast report card tools.",
+    whatWeDeliver: [
+      "School website with clear admission forms & fee structure",
+      "Parent and teacher mobile app for daily updates",
+      "Attendance, fee tracking & report card automation",
+      "24/7 enquiry chatbot for common parent questions",
+    ],
+    liveDemos: [
+      { name: "Explore School Solutions", demoUrl: "/industries/schools" },
+      { name: "Free Website Audit", demoUrl: "/contact?service=website-audit" },
+    ],
+  },
+  {
+    id: "real-estate",
+    name: "Real Estate",
+    shortTitle: "Real Estate",
+    microTag: "Listings, CRM, Follow-ups",
+    subtitle: "Agents, Property Dealers & Housing Societies",
+    icon: Globe2,
+    image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=80",
+    badge: "Built for Real Estate",
+    color: "from-amber-500/20 to-orange-500/20",
+    border: "border-amber-500/30",
+    accent: "text-amber-400",
+    headline: "Stop losing property leads inside messy WhatsApp chats and Excel sheets.",
+    plainExplanation:
+      "When a buyer asks about a plot or house, slow follow-up kills the deal. We build fast property listing websites, lead capture forms, a simple CRM dashboard, automated follow-up reminders, and dedicated project pages for housing societies.",
+    whatWeDeliver: [
+      "Mobile-friendly property listing & society project pages",
+      "Simple CRM dashboard replacing Excel lead sheets",
+      "Automated WhatsApp & email follow-up reminders",
+      "Lead capture forms routed straight to your agents",
+    ],
+    liveDemos: [
+      { name: "Explore Real Estate Solutions", demoUrl: "/industries/real-estate" },
+      { name: "Free Website Audit", demoUrl: "/contact?service=website-audit" },
     ],
   },
 ];
@@ -483,7 +536,16 @@ export function HumanBusinessBridge() {
           </div>
 
           {/* Active Industry Detail Showcase */}
-          <div className="mt-8 rounded-2xl border border-slate-200 bg-slate-50/60 p-4 sm:p-8">
+          <div className="mt-6 flex justify-center">
+            <CharacterGuide
+              avatarId={4}
+              name="Industry Guide"
+              sticker="TAP A TILE"
+              badge="🧭"
+              message="Tap any industry tile above—including Schools & Real Estate—to see what we build for your business."
+            />
+          </div>
+          <div className="mt-6 rounded-2xl border-2 border-slate-900 bg-slate-50/60 p-4 shadow-[5px_5px_0px_#0f172a] sm:p-8">
             <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
               {/* Left Column: Clear Explanation & Deliverables */}
               <div className="lg:col-span-7">

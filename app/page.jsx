@@ -3,6 +3,7 @@ import { AiToolsAutomationSection } from "@/components/sections/ai-tools-automat
 import { ContactSection } from "@/components/sections/contact-section";
 import { DevCrafterHomeExperience } from "@/components/sections/devcrafter-home-experience";
 import { HomeHero } from "@/components/sections/home-hero";
+import { MemeWeekSection } from "@/components/sections/meme-week-section";
 import { HumanBusinessBridge } from "@/components/sections/human-business-bridge";
 import { InteractiveServiceDemos } from "@/components/sections/interactive-service-demos";
 import { TestimonialsSection } from "@/components/sections/testimonials-section";
@@ -35,6 +36,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <HomeHero />
+      <MemeWeekSection />
       <HumanBusinessBridge />
       <InteractiveServiceDemos />
       <DevCrafterHomeExperience />

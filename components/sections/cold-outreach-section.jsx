@@ -114,10 +114,10 @@ const intelligenceTools = [
 ];
 
 const metrics = [
-  { value: "+94%", label: "Primary Inbox Deliverability" },
-  { value: "3.8x", label: "Qualified Discovery Meeting Rate" },
-  { value: "100%", label: "Salesforce & CRM Pipeline Sync" },
-  { value: "0% Spam", label: "Strict Compliance & Scrubbed Lists" },
+  { value: "SPF/DKIM", label: "Deliverability-First Warmup" },
+  { value: "3-Channel", label: "Cold Call, SMS & Email Sync" },
+  { value: "CRM Sync", label: "Salesforce & Pipeline Tracking" },
+  { value: "10DLC", label: "Compliance & Scrubbed Lists" },
 ];
 
 export function ColdOutreachSection() {

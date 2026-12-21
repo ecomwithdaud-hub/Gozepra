@@ -15,34 +15,34 @@ import { TiltCard } from "@/components/ui/TiltCard";
 
 const disqualifications = [
   {
-    title: "No $300 Template Sites",
+    title: "No Generic Template Sites",
     description:
-      "We do not install bloated WordPress themes or generic drag-and-drop templates. We engineer bespoke, sub-second web platforms designed to convert high-ticket clients.",
+      "We do not install bloated WordPress themes or generic drag-and-drop templates. We engineer custom, fast web platforms designed to convert serious clients.",
   },
   {
     title: "No Uncommitted Spec Work",
     description:
-      "We partner with businesses that have validated market models and are ready to invest in serious digital infrastructure. We do not engage in multi-agency unpaid pitch contests.",
+      "We partner with businesses that are ready to invest in serious digital infrastructure. We do not engage in multi-agency unpaid pitch contests.",
   },
   {
     title: "No Cutting Corners on Speed or Security",
     description:
-      "Every deployment must meet strict international standards: sub-1.2s edge delivery, strict data protection, clean semantic HTML, and zero bloat.",
+      "Every deployment is built to modern web standards: edge-cached delivery, clean semantic HTML, data protection best practices, and zero bloat.",
   },
 ];
 
 const ironcladGuarantees = [
   {
     icon: Zap,
-    title: "Contractual 95+ Core Web Vitals",
+    title: "Lighthouse Best Practices",
     description:
-      "Every production website we deploy is guaranteed to achieve a 95+ Google Lighthouse Mobile score, or we optimize it free of charge.",
+      "Every production website we deploy is tested and optimized against Google Lighthouse performance and Core Web Vitals guidelines.",
   },
   {
     icon: LockKeyhole,
-    title: "100% IP & Code Rights",
+    title: "Full IP & Code Rights",
     description:
-      "You receive complete source code, Figma assets, and production deployment credentials. No proprietary hostage fees or vendor lock-in.",
+      "You receive complete source code, design assets, and production deployment credentials upon project completion. No proprietary lock-in.",
   },
   {
     icon: ShieldCheck,

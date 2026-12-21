@@ -10,6 +10,7 @@ import { useLanguage } from "@/components/providers/language-provider";
 import { services } from "@/lib/site";
 import { slugify } from "@/lib/utils";
 import { CyberCircuitBackground } from "@/components/ui/CyberCircuitBackground";
+import { CharacterGuide } from "@/components/playful/CharacterGuide";
 
 export function ServicesGrid({
   showHeader = true,
@@ -25,20 +26,28 @@ export function ServicesGrid({
       <CyberCircuitBackground />
       <div className="container relative z-10">
         {showHeader ? (
-          <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-            <SectionHeading
-              eyebrow={t("services.eyebrow")}
-              title={title ?? t("services.title")}
-              // description={description}
+          <div className="space-y-6">
+            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+              <SectionHeading
+                eyebrow={t("services.eyebrow")}
+                title={title ?? t("services.title")}
+              />
+              {showCta ? (
+                <Button asChild variant="outline" size="lg">
+                  <Link href="/contact">
+                    {t("services.cta")}
+                    <ArrowRight className="h-4 w-4" />
+                  </Link>
+                </Button>
+              ) : null}
+            </div>
+            <CharacterGuide
+              avatarId={1}
+              name="The Developer"
+              sticker="BRIEFING"
+              badge="⚡"
+              message="Pick any service card below to see what we build, how our steps work, and real examples—no tech jargon."
             />
-            {showCta ? (
-              <Button asChild variant="outline" size="lg">
-                <Link href="/contact">
-                  {t("services.cta")}
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </Button>
-            ) : null}
           </div>
         ) : null}
 

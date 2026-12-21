@@ -161,7 +161,7 @@ export function UnifiedPortfolioHub() {
       {showCaseStudies ? (
         <div id="case-studies-section" className="border-t border-slate-200">
           <CaseStudySpotlight />
-          <EnterpriseCaseStudies />
+          <EnterpriseCaseStudies headingAs="h2" />
           <WikiRgShowcase />
         </div>
       ) : null}

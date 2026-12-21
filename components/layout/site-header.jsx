@@ -34,6 +34,8 @@ const navTranslationKeys = {
   "/about": "nav.about",
   "/services": "nav.services",
   "/portfolio": "nav.portfolio",
+  "/blog": "nav.blog",
+  "/memes": "nav.memes",
   "/case-studies": "nav.caseStudies",
   "/contact": "nav.contact",
 };
@@ -433,7 +435,7 @@ export function SiteHeader() {
                       isActive && "border border-cyan-500/40 bg-cyan-950/60 text-cyan-300",
                     )}
                   >
-                    <span>{t(navTranslationKeys[item.href] ?? "nav.contact")}</span>
+                    <span>{t(navTranslationKeys[item.href] ?? "nav.contact") || item.label}</span>
                   </Link>
                 );
               })}

@@ -8,6 +8,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useLanguage } from "@/components/providers/language-provider";
+import { ZepMascot } from "@/components/playful/ZepMascot";
+import { triggerConfettiBurst } from "@/components/playful/confetti";
 import {
   contactSchema,
 } from "@/lib/contact-schema";
@@ -84,6 +86,7 @@ export function ContactForm() {
 
     setFormData(initialState);
     setErrors({});
+    triggerConfettiBurst();
     setStatus({
       type: "success",
       message:
@@ -211,13 +214,16 @@ export function ContactForm() {
 
         {status.message ? (
           <div
-            className={`rounded-2xl border px-4 py-3 text-sm ${
+            className={`flex items-center gap-3 rounded-2xl border px-4 py-3 text-sm ${
               status.type === "success"
                 ? "border-emerald-500/30 bg-emerald-950/60 text-emerald-300"
                 : "border-rose-500/30 bg-rose-950/60 text-rose-300"
             }`}
           >
-            {status.message}
+            {status.type === "success" && (
+              <ZepMascot pose="celebrating" size={44} animate={false} />
+            )}
+            <span>{status.message}</span>
           </div>
         ) : null}
       </div>

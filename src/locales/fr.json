@@ -16,7 +16,9 @@
     "websiteDevelopmentDescription": "Déploiements de sites en direct, builds frontend et livraison web prête pour les clients.",
     "caseStudiesDescription": "Études de cas d'ingénierie détaillées, résultats mesurables et architectures.",
     "socialMediaMarketingDescription": "Exemples de campagnes, aperçus de rapports et travaux de marketing de croissance.",
-    "thumbnailDesigningDescription": "Concepts de miniatures YouTube, couvertures percutantes et mises en page visuelles."
+    "thumbnailDesigningDescription": "Concepts de miniatures YouTube, couvertures percutantes et mises en page visuelles.",
+    "blog": "Blog",
+    "memes": "Memes"
   },
   "hero": {
     "eyebrow": "Livraison numérique, axée sur les résultats",
@@ -508,9 +510,9 @@
       "title": "Bâti pour la confiance, la rapidité et des résultats réels.",
       "description": "Ingénierie éprouvée et exécution numérique conçues pour développer vos revenus.",
       "accreditations": [
-        "Certifié ISO (Normes de Qualité)",
-        "Approuvé FBR (Pakistan)",
-        "LLC Enregistrée (États-Unis)"
+        "Ingénierie Axée Qualité",
+        "Livraison Transparente & Propriété",
+        "Présence Pakistan & Internationale"
       ],
       "chat": "Discutons ensemble",
       "metrics": [
@@ -526,7 +528,7 @@
         },
         {
           "title": "Infrastructure Sécurisée",
-          "description": "Sécurité conforme ISO, hautes performances et aucune interruption pour accompagner votre croissance."
+          "description": "Architecture sécurisée, performances fiables et déploiements cloud évolutifs pour accompagner votre croissance."
         },
         {
           "title": "Exécution Axée Croissance",
@@ -534,58 +536,58 @@
         },
         {
           "title": "Partenariat Client Dédié",
-          "description": "Communication directe avec les développeurs, cycles rapides et support 24/7."
+          "description": "Communication directe avec les développeurs, cycles rapides et support dédié pour avancer en confiance."
         }
       ]
     },
     "testimonials": {
       "eyebrow": "Confiance clients & avis",
       "title": "Ce que nos clients internationaux disent de nous.",
-      "description": "De vrais témoignages d'entreprises et de marques dans le web, l'IA, l'e-commerce et le marketing.",
+      "description": "Exemples illustratifs et retours projets sur le web, l'IA, l'e-commerce et la croissance.",
       "items": [
         {
-          "quote": "Zepra Tech a construit notre plateforme rapidement. La gestion des profils fonctionne sans aucun ralentissement.",
-          "role": "Témoignage projet MERN",
+          "quote": "Zepra Tech a conçu notre plateforme proprement. La gestion des profils et documents est fluide.",
+          "role": "Exemple de projet",
           "service": "MERN Stack"
         },
         {
-          "quote": "Notre boutique Shopify s'est développée de manière fluide. Les personnalisations ont augmenté les conversions de 35%.",
-          "role": "Projet E-Commerce",
-          "service": "Shopify Plus"
+          "quote": "Notre boutique a évolué avec une navigation mobile plus rapide et un tunnel d'achat simplifié.",
+          "role": "Scénario illustratif",
+          "service": "Shopify"
         },
         {
-          "quote": "Un assistant IA personnalisé a automatisé 70% des demandes de support, économisant des centaines d'heures.",
-          "role": "Opérations clients",
-          "service": "Automation IA"
+          "quote": "Un assistant IA a géré les questions courantes en continu, libérant notre équipe pour les demandes complexes.",
+          "role": "Scénario illustratif",
+          "service": "Automatisation IA"
         },
         {
-          "quote": "Notre tableau de bord est devenu un produit SaaS intuitif, et la rétention d'utilisateurs a augmenté.",
-          "role": "Équipe produit SaaS",
-          "service": "Redesign UI/UX"
+          "quote": "Notre tableau de bord complexe est devenu un produit SaaS intuitif avec un accueil clair.",
+          "role": "Scénario illustratif",
+          "service": "Refonte UI/UX"
         },
         {
-          "quote": "Les classements SEO et le flux de leads ont augmenté en 90 jours. L'équipe a été stratégique.",
-          "role": "Client marketing",
+          "quote": "La visibilité et les demandes qualifiées ont progressé régulièrement avec des rapports hebdomadaires clairs.",
+          "role": "Scénario illustratif",
           "service": "SEO & Croissance"
         },
         {
-          "quote": "Notre application web entreprise est arrivée en avance, avec une architecture solide et sécurisée.",
-          "role": "Équipe produit Entreprise",
+          "quote": "Notre application web a été lancée dans les délais avec une architecture propre et documentée.",
+          "role": "Scénario illustratif",
           "service": "App Web Sur Mesure"
         },
         {
-          "quote": "Notre application multiplateforme est rapide et intuitive, avec une excellente navigation.",
-          "role": "Équipe produit mobile",
+          "quote": "Notre application mobile multiplateforme est rapide et intuitive, avec un suivi clair à chaque sprint.",
+          "role": "Scénario illustratif",
           "service": "App Mobile"
         },
         {
-          "quote": "Le déploiement cloud est plus rapide, avec une disponibilité du système à 99,9%.",
-          "role": "Équipe plateforme cloud",
+          "quote": "Le nouveau pipeline cloud est plus rapide, plus propre et bien plus simple à maintenir.",
+          "role": "Scénario illustratif",
           "service": "DevOps & Cloud"
         },
         {
-          "quote": "Zepra a géré du design au lancement sous un même toit, avec une responsabilité exemplaire.",
-          "role": "Équipe marque et numérique",
+          "quote": "Zepra a géré du design jusqu'au lancement sous un même toit, avec une responsabilité claire.",
+          "role": "Scénario illustratif",
           "service": "Stratégie de Marque"
         }
       ]

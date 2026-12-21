@@ -15,6 +15,7 @@ import { ContactForm } from "@/components/shared/contact-form";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/components/providers/language-provider";
+import { CharacterGuide } from "@/components/playful/CharacterGuide";
 import { siteMeta, socialLinks } from "@/lib/site";
 
 export function ContactSection({ showHeader = true }) {
@@ -29,7 +30,7 @@ export function ContactSection({ showHeader = true }) {
         {showHeader ? (
           <SectionHeading
             eyebrow={t("contact.eyebrow")}
-            title={t("contact.title")}
+            title="Ready to stop doing everything by hand?"
             description={t("contact.description")}
             eyebrowClassName="px-5 py-2 text-xs sm:text-sm font-semibold border-blue-200 bg-blue-50 text-blue-700"
             titleClassName="text-slate-900"
@@ -45,16 +46,26 @@ export function ContactSection({ showHeader = true }) {
               <span className="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
             </span>
             <div className="text-xs sm:text-sm font-medium">
-              <strong className="text-emerald-700 font-bold">Engineering Capacity: </strong>
-              <span className="text-slate-700">80% Committed • Accepting only 2 new client deployments for Q2</span>
+              <strong className="text-emerald-700 font-bold">Project Intake: </strong>
+              <span className="text-slate-700">Now booking discovery calls for new software, AI &amp; growth projects</span>
             </div>
           </div>
           <div className="hidden sm:flex items-center gap-2 text-xs text-slate-600">
             <span className="inline-block h-1.5 w-1.5 rounded-full bg-blue-600" />
-            <span>Strict NDA Protected</span>
+            <span>NDA Available on Request</span>
             <span className="inline-block h-1.5 w-1.5 rounded-full bg-blue-600" />
-            <span>Sub-2-Hour Direct SLA</span>
+            <span>Direct Leadership Response</span>
           </div>
+        </div>
+
+        <div className="mt-6">
+          <CharacterGuide
+            avatarId={5}
+            name="Project Guide"
+            sticker="SIDEKICK"
+            badge="📝"
+            message="Fill out the short form on the right (takes 60 seconds) or pick Call / WhatsApp on the left—no pushy sales scripts."
+          />
         </div>
 
         <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">

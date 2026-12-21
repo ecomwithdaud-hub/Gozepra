@@ -14,6 +14,7 @@ import { Logo } from "@/components/shared/logo";
 import { useLanguage } from "@/components/providers/language-provider";
 import { siteMeta, socialLinks } from "@/lib/site";
 import { GlobalEdgeTelemetry } from "@/components/ui/GlobalEdgeTelemetry";
+import { ZepMascot } from "@/components/playful/ZepMascot";
 
 function XIcon({ className }) {
   return (
@@ -47,7 +48,8 @@ const navigationGroups = [
   {
     title: "Solutions",
     links: [
-      { label: "Custom Software", href: "/website-development" },
+      { label: "Schools & Education", href: "/industries/schools" },
+      { label: "Real Estate", href: "/industries/real-estate" },
       { label: "Workflow Automation", href: "/services#ai-agents-bots" },
       { label: "AI Ops", href: "/services#ai-agents-bots" },
       { label: "Enterprise Systems", href: "/services" },
@@ -65,11 +67,11 @@ const navigationGroups = [
   {
     title: "Resources",
     links: [
+      { label: "Blog", href: "/blog" },
+      { label: "Memes", href: "/memes" },
       { label: "Portfolio", href: "/portfolio" },
       { label: "Case Studies", href: "/portfolio#case-studies-section" },
-      { label: "Web Demos (24)", href: "/portfolio#web-development" },
-      { label: "Guides", href: "/services" },
-      { label: "News", href: "/portfolio#case-studies-section" },
+      { label: "Sample Demos (28)", href: "/portfolio#web-development" },
     ],
   },
   {
@@ -96,7 +98,7 @@ const defaultLocations = [
     flag: "🇺🇸",
     name: "USA",
     detail: "Middletown, Delaware",
-    note: "US Recognized Tech Agency",
+    note: "Serving US & International Clients",
   },
   {
     flag: "🇵🇰",
@@ -269,7 +271,7 @@ export function SiteFooter() {
         <div className="hidden md:block border-t border-b border-slate-800 py-6">
           <div>
             <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-slate-400">
-              {getTranslation("footer.technology", "TECHNOLOGY PARTNERS")}
+              {getTranslation("footer.technology", "PLATFORMS & CLOUD ECOSYSTEM")}
             </h3>
             <div className="mt-3 flex flex-wrap items-center gap-3 sm:gap-4">
               {partners.map((partner) => (
@@ -280,7 +282,7 @@ export function SiteFooter() {
                   <PartnerMark mark={partner.mark} />
                   {partner.mark === "shopify" ? (
                     <span className="whitespace-nowrap text-xs font-semibold">
-                      Shopify Plus Partner
+                      Shopify
                     </span>
                   ) : partner.mark === "salesforce" ? (
                     <span className="text-sm font-semibold">salesforce</span>
@@ -337,6 +339,9 @@ export function SiteFooter() {
 
         <div className="flex flex-col gap-5 border-t border-slate-800 pt-6 text-sm text-slate-400 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <ZepMascot pose="sleeping" size={44} animate={false} />
+            <span className="font-semibold text-cyan-300">No spam. No 3 AM calls. Just good software.</span>
+            <span aria-hidden="true">|</span>
             <span>© 2026 Zepra Tech</span>
             <span aria-hidden="true">|</span>
             <span>{getTranslation("footer.allRightsReserved", "All Rights Reserved")}</span>

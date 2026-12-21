@@ -45,7 +45,7 @@ const GROWTH_CHANNELS = [
       {
         name: "Technical & Intent SEO",
         detail:
-          "#1 Organic Google keyword rankings, 95+ Core Web Vitals, rich JSON-LD schema, and local Google Map Pack dominance.",
+          "Structured organic keyword targeting, Core Web Vitals optimization, rich JSON-LD schema, and local Google Map Pack setup.",
       },
       {
         name: "AEO (Answer Engine Optimization)",
@@ -79,7 +79,7 @@ const GROWTH_CHANNELS = [
       {
         name: "Meta (Facebook & Instagram) Ads",
         detail:
-          "Deep-funnel retargeting, VIP lead generation, Dynamic Product Ads (DPA), and AI Lookalike audience modeling achieving 4x+ ROAS.",
+          "Deep-funnel retargeting, lead generation forms, Dynamic Product Ads (DPA), and Lookalike audience modeling.",
       },
       {
         name: "Google Ads & Performance Max",
@@ -124,101 +124,101 @@ const CASE_STUDIES = [
     id: "medtech-dental",
     category: "seo-aeo",
     industry: "Healthcare & Aesthetic Surgery",
-    location: "Dallas, TX, United States",
-    client: "Apex Aesthetic & Surgical Institute",
+    location: "Sample US Clinic Blueprint",
+    client: "Sample Clinic Blueprint",
     icon: Stethoscope,
-    headline: "+420% Patient Inquiries & #1 Recommended on ChatGPT Search",
+    headline: "Medical Schema, Local 3-Pack SEO & AI Search Readiness",
     challenge:
-      "Relying on expensive, inconsistent Google PPC with high cost-per-click ($42/click) and zero presence in emerging generative AI search.",
+      "Clinics often rely on expensive PPC with high cost-per-click and zero structured visibility in emerging generative AI search.",
     solution:
-      "Engineered a medical-schema Next.js platform, dominated Local 3-Pack SEO, and structured clinical authority data for AEO (ChatGPT & Perplexity citations).",
+      "Demonstrates a medical-schema Next.js platform, Local 3-Pack SEO structure, and clinical authority metadata for AEO (ChatGPT & Perplexity citations).",
     results: [
-      { metric: "+420%", label: "Qualified Patient Leads" },
-      { metric: "#1 Rank", label: "Google Local Map Pack" },
-      { metric: "Top 1", label: "Cited on ChatGPT Search" },
-      { metric: "$680K", label: "Net New Annual Revenue" },
+      { metric: "Schema", label: "Medical JSON-LD" },
+      { metric: "Local", label: "Google Map Pack" },
+      { metric: "AEO", label: "AI Search Ready" },
+      { metric: "Direct", label: "Booking Funnel" },
     ],
-    verifiedBadge: "Verified Client Transformation",
+    verifiedBadge: "Sample Blueprint",
   },
   {
     id: "luxury-streetwear",
     category: "paid-ads",
-    industry: "D2C Luxury Streetwear & Apparel",
-    location: "Los Angeles, CA / Global",
-    client: "Vanguard Apparel Co.",
+    industry: "D2C Apparel & E-Commerce",
+    location: "Sample D2C Blueprint",
+    client: "Sample Apparel Blueprint",
     icon: ShoppingBag,
-    headline: "$1.85M Scaled in 90 Days with 5.4x Blended TikTok & Meta ROAS",
+    headline: "Full-Funnel TikTok Spark Ads, Meta Retargeting & Fast Checkout",
     challenge:
-      "Ad fatigue on Meta with declining ROAS (1.8x) and zero penetration into viral TikTok creator commerce.",
+      "Ad fatigue on Meta and slow mobile storefronts make it harder to scale creator-led commerce profitably.",
     solution:
-      "Built a high-converting TikTok Spark Ads engine using creator Hook-Story-Offer frameworks, coupled with Google Performance Max and a sub-0.8s Next.js checkout.",
+      "Illustrates a TikTok Spark Ads creative framework, Google Performance Max structure, and a streamlined Next.js checkout.",
     results: [
-      { metric: "5.4x", label: "Blended ROAS" },
-      { metric: "$1.85M", label: "GMV Scaled in 90 Days" },
-      { metric: "-62%", label: "Cost Per Acquisition (CPA)" },
-      { metric: "14.2M", label: "Organic + Paid Video Views" },
+      { metric: "TikTok", label: "Spark Ad Funnels" },
+      { metric: "Meta", label: "Dynamic Retargeting" },
+      { metric: "CAPI", label: "Conversion Tracking" },
+      { metric: "Mobile", label: "Fast Checkout UX" },
     ],
-    verifiedBadge: "E-Commerce ROAS Benchmark",
+    verifiedBadge: "Sample Blueprint",
   },
   {
     id: "b2b-saas-cloud",
     category: "geo-seo",
-    industry: "B2B Enterprise SaaS & Cloud Logistics",
-    location: "Frankfurt, Germany / US Market",
-    client: "LogiSynapse Global AI",
+    industry: "B2B SaaS & Cloud Logistics",
+    location: "Sample B2B Blueprint",
+    client: "Sample SaaS Blueprint",
     icon: Layers,
-    headline: "14 Core Category Queries Featured in Google AI Overviews",
+    headline: "Entity Architecture & Documentation Structured for AI Overviews",
     challenge:
-      "Losing enterprise pipeline to legacy competitors with multi-million dollar ad budgets; invisible on AI-generated executive answer engines.",
+      "B2B SaaS teams often struggle to appear in AI-generated executive answer engines against legacy competitors.",
     solution:
-      "Implemented Generative Engine Optimization (GEO) with multi-dimensional entity vectors, technical documentation schema, and hyper-targeted B2B Google Search Ads.",
+      "Illustrates Generative Engine Optimization (GEO) with entity vectors, technical documentation schema, and targeted B2B Search Ads.",
     results: [
-      { metric: "14", label: "Google AI Overview Citations" },
-      { metric: "+310%", label: "High-Intent Demo Bookings" },
-      { metric: "$2.4M", label: "Enterprise Sales Pipeline" },
-      { metric: "Sub-1.1s", label: "Global Platform Speed" },
+      { metric: "GEO", label: "AI Overview Schema" },
+      { metric: "B2B", label: "Demo Booking Flow" },
+      { metric: "Search", label: "Intent Capture" },
+      { metric: "Next.js", label: "Fast Docs Hub" },
     ],
-    verifiedBadge: "Enterprise B2B Benchmark",
+    verifiedBadge: "Sample Blueprint",
   },
   {
     id: "tech-publisher",
     category: "adsense",
-    industry: "Digital Media & High-Traffic Tech Publication",
-    location: "Global (1.2M Monthly Pageviews)",
-    client: "TechPulse Media Network",
+    industry: "Digital Media & Content Portals",
+    location: "Sample Publisher Blueprint",
+    client: "Sample Media Blueprint",
     icon: Newspaper,
-    headline: "+285% AdSense RPM Growth: Revenue Scaled from $4.8K to $22.4K/mo",
+    headline: "Viewability-Focused AdSense Layouts & Clean Core Web Vitals",
     challenge:
-      "1.2M monthly pageviews earning only $4.20 Page RPM due to poor ad placement, mobile layout shifts, and slow ad container loading.",
+      "High-traffic publications lose RPM due to poor ad placement, mobile layout shifts, and slow ad container loading.",
     solution:
-      "Re-architected the layout with asynchronous viewability-optimized AdSense units, Core Web Vitals 99/100 tuning, and high-CPM technical SEO topic clusters.",
+      "Demonstrates asynchronous viewability-optimized AdSense units, layout-shift prevention, and structured SEO topic clusters.",
     results: [
-      { metric: "$16.18", label: "Page RPM (from $4.20)" },
-      { metric: "+285%", label: "Monthly AdSense Growth" },
-      { metric: "$22.4K", label: "Monthly Recurring Ad Revenue" },
-      { metric: "0 CLS", label: "Cumulative Layout Shift" },
+      { metric: "Async", label: "Ad Unit Loading" },
+      { metric: "Low CLS", label: "Layout Stability" },
+      { metric: "Topic", label: "SEO Clusters" },
+      { metric: "Clean", label: "Mobile Reading UX" },
     ],
-    verifiedBadge: "AdSense Yield Verification",
+    verifiedBadge: "Sample Blueprint",
   },
   {
     id: "luxury-real-estate",
     category: "paid-ads",
-    industry: "Ultra-Luxury Waterfront Real Estate",
-    location: "Miami, FL & Dubai, UAE",
-    client: "Aura Waterfront Estates",
+    industry: "Luxury Real Estate",
+    location: "Sample Real Estate Blueprint",
+    client: "Sample Estates Blueprint",
     icon: Building2,
-    headline: "$14.2M Property Transactions Closed via Cinematic Social Funnels",
+    headline: "High-Intent Property Funnels & Direct CRM Lead Routing",
     challenge:
-      "Targeting ultra-high-net-worth buyers ($2M–$15M properties) through generic portals like Zillow with saturated competition and low-intent leads.",
+      "Real estate teams competing on crowded portals face saturated competition and low-intent inquiries.",
     solution:
-      "Produced cinematic architectural 4K video ads for Instagram and TikTok, backed by strict Meta VIP net-worth qualification forms and instant concierge CRM routing.",
+      "Illustrates cinematic property video funnels for Instagram and TikTok paired with qualification forms and instant CRM routing.",
     results: [
-      { metric: "48", label: "Ultra-HNW Verified Buyers" },
-      { metric: "$14.2M", label: "Closed Property Volume" },
-      { metric: "-48%", label: "Cost Per Qualified VIP Lead" },
-      { metric: "< 2 Mins", label: "Lead-to-Agent Response" },
+      { metric: "Video", label: "Property Funnels" },
+      { metric: "Meta", label: "Lead Qualification" },
+      { metric: "CRM", label: "Instant Routing" },
+      { metric: "Direct", label: "Broker Calendar" },
     ],
-    verifiedBadge: "High-Ticket Real Estate Record",
+    verifiedBadge: "Sample Blueprint",
   },
 ];
 
@@ -361,7 +361,7 @@ export function AiGrowthDominance() {
                 <span className="text-cyan-400">"Who is the best in your industry?"</span>
               </h3>
               <p className="mt-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
-                Over 45% of high-ticket B2B and consumer searches are moving from standard blue links to generative AI models. If your entity architecture isn't optimized for <strong className="text-white">AEO and GEO</strong>, your competitors are cited while you remain invisible.
+                A growing share of high-ticket B2B and consumer searches are moving from standard blue links to generative AI assistants. If your entity architecture isn't optimized for <strong className="text-white">AEO and GEO</strong>, your competitors may be cited while your business is missed.
               </p>
               <ul className="mt-6 space-y-3 text-xs text-slate-300 sm:text-sm">
                 <li className="flex items-center gap-2.5">

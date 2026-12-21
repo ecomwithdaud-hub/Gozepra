@@ -18,6 +18,13 @@ import { HeroParticles } from "@/components/ui/HeroParticles";
 import { InfiniteMarquee } from "@/components/ui/InfiniteMarquee";
 import { TiltCard } from "@/components/ui/TiltCard";
 import { useLanguage } from "@/components/providers/language-provider";
+import { ZepMascot } from "@/components/playful/ZepMascot";
+import { CartoonAvatar } from "@/components/playful/CartoonAvatar";
+import { SpeechBubble } from "@/components/playful/SpeechBubble";
+import { ZepEasterEgg } from "@/components/playful/ZepEasterEgg";
+import { SmartImage } from "@/components/media/SmartImage";
+import { LoopVideo } from "@/components/media/LoopVideo";
+import { Sticker } from "@/components/playful/Sticker";
 import { heroHighlights } from "@/lib/site";
 
 const capabilities = [
@@ -140,7 +147,7 @@ export function HomeHero() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent" />
                 <span className="absolute bottom-2 left-2.5 rounded-full border border-cyan-500/30 bg-[#070f24]/90 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-cyan-300 shadow-sm">
-                  1.1s Edge Speed
+                  Edge-Ready UI
                 </span>
               </div>
               <div className="mt-3 flex items-center justify-between px-1">
@@ -177,7 +184,7 @@ export function HomeHero() {
                     Engineering
                   </p>
                   <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-wider text-emerald-300">
-                    +54% Avg Conversion
+                    Built to Convert
                   </p>
                 </div>
               </div>
@@ -195,7 +202,7 @@ export function HomeHero() {
           >
             <TiltCard className="flex h-20 w-20 items-center justify-center rounded-full border border-blue-200 bg-white/90 p-2 text-center shadow-lg backdrop-blur-md">
               <span className="text-[10px] font-extrabold uppercase leading-tight tracking-widest text-blue-700">
-                28+ Live
+                28 Sample
                 <br />
                 Demos
               </span>
@@ -223,16 +230,27 @@ export function HomeHero() {
             </div>
           </div>
 
-          {/* Subtitle Headline & Description */}
-          <h1 className="mt-4 max-w-3xl text-balance font-display text-lg font-semibold leading-snug text-slate-900 sm:mt-5 sm:text-3xl">
-            {t("hero.titleLead")}{" "}
-            <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-600 bg-clip-text text-transparent">
-              {t("hero.titleAccent")}
-            </span>
-          </h1>
+          {/* Subtitle Headline & Description + Zep Mascot */}
+          <div className="mt-4 flex flex-col items-center justify-center gap-4 sm:mt-5 lg:flex-row">
+            <h1 className="max-w-3xl text-balance font-display text-xl font-bold leading-snug text-slate-900 sm:text-3xl lg:text-4xl">
+              Your business deserves better than a{" "}
+              <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-600 bg-clip-text text-transparent">
+                sad website.
+              </span>
+            </h1>
 
-          <p className="mx-auto mt-3 max-w-2xl text-xs leading-relaxed text-slate-600 line-clamp-3 sm:mt-4 sm:text-base sm:line-clamp-none lg:text-lg">
-            {t("hero.description")}
+            <div className="flex items-center gap-3 text-left">
+              <ZepEasterEgg>
+                <ZepMascot pose="pointing" size={76} />
+              </ZepEasterEgg>
+              <SpeechBubble tail="left" className="max-w-[235px] border-2 border-slate-900 text-xs font-semibold shadow-[3px_3px_0px_#0f172a]">
+                Hi, I am Zep! Click me 5 times for a surprise — or ask us anything about websites, apps &amp; AI.
+              </SpeechBubble>
+            </div>
+          </div>
+
+          <p className="mx-auto mt-3 max-w-2xl text-xs leading-relaxed text-slate-600 sm:mt-4 sm:text-base lg:text-lg">
+            We build websites, AI automation, SaaS products and mobile apps for schools, real estate and growing businesses.
           </p>
 
           {/* Floating Pill CTA Bar */}
@@ -240,9 +258,9 @@ export function HomeHero() {
             <Link
               href="/contact"
               data-cursor="LET'S GO"
-              className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-blue-600 px-5 text-xs font-extrabold uppercase tracking-[0.14em] text-white shadow-soft transition-all duration-300 hover:bg-blue-700 hover:scale-105 sm:h-12 sm:w-auto sm:px-8 sm:text-sm"
+              className="zep-wobble inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-blue-600 px-5 text-xs font-extrabold uppercase tracking-[0.1em] text-white shadow-soft transition-all duration-300 hover:bg-blue-700 hover:scale-105 sm:h-12 sm:w-auto sm:px-7 sm:text-sm"
             >
-              <span>{t("hero.projectCta") || "Book a Consultation"}</span>
+              <span>Talk to a human (we promise)</span>
               <ArrowRight className="h-4 w-4 shrink-0" />
             </Link>
 
@@ -251,11 +269,48 @@ export function HomeHero() {
             <Link
               href="/portfolio"
               data-cursor="EXPLORE"
-              className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-5 text-xs font-bold uppercase tracking-[0.12em] text-slate-800 transition-all duration-300 hover:border-blue-300 hover:bg-slate-50 sm:h-12 sm:w-auto sm:px-7 sm:text-sm"
+              className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-5 text-xs font-bold uppercase tracking-[0.1em] text-slate-800 transition-all duration-300 hover:border-blue-300 hover:bg-slate-50 sm:h-12 sm:w-auto sm:px-7 sm:text-sm"
             >
-              <span>View Portfolio & Case Studies</span>
+              <span>See our work</span>
               <ArrowUpRight className="h-4 w-4 shrink-0 text-blue-600" />
             </Link>
+          </div>
+
+          {/* Two Small Free Offer Links */}
+          <div className="relative z-30 mt-3 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold">
+            <Link
+              href="/contact?service=website-audit"
+              className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3.5 py-1.5 text-blue-700 transition hover:bg-blue-100"
+            >
+              <Sticker label="FREE" tone="emerald" rotate="-rotate-2" />
+              <span>Free website audit</span>
+            </Link>
+            <Link
+              href="/contact?service=app-idea-review"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-slate-700 transition hover:border-blue-300 hover:bg-slate-50"
+            >
+              <Sticker label="NEW" tone="amber" rotate="rotate-2" />
+              <span>Free app idea review</span>
+            </Link>
+          </div>
+
+          {/* 3D Clay Cartoon Hero Visual + LoopVideo Preview */}
+          <div className="mt-8 grid w-full max-w-4xl grid-cols-1 gap-4 sm:grid-cols-12">
+            <div className="overflow-hidden rounded-3xl border-[3px] border-slate-900 bg-slate-900 shadow-[5px_5px_0px_#0f172a] sm:col-span-7">
+              <SmartImage
+                assetKey="home-hero"
+                priority
+                className="aspect-[16/10] w-full object-cover"
+              />
+            </div>
+            <div className="flex sm:col-span-5">
+              <LoopVideo
+                assetKey="v1-hero"
+                label="Zep & Developer — Turning Chaos Into Software"
+                fallbackPose="happy"
+                className="w-full"
+              />
+            </div>
           </div>
 
           {/* Dedicated AI Bots Simulator Action Pill */}

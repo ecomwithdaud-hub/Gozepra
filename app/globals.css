@@ -262,10 +262,52 @@
   @media (prefers-reduced-motion: reduce) {
     .capability-marquee-track,
     .hero-highlight,
-    .testimonial-reveal {
-      animation: none;
+    .testimonial-reveal,
+    .zep-float,
+    .zep-wobble:hover,
+    .zep-pop-in {
+      animation: none !important;
+      transform: none !important;
     }
   }
+}
+
+@keyframes zep-float-idle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes zep-wobble-kf {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-3deg); }
+  75% { transform: rotate(3deg); }
+}
+
+@keyframes zep-pop-in-kf {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.zep-float {
+  animation: zep-float-idle 3.6s ease-in-out infinite;
+}
+
+.zep-wobble:hover {
+  animation: zep-wobble-kf 0.4s ease-in-out;
+}
+
+.zep-pop-in {
+  animation: zep-pop-in-kf 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 @layer utilities {

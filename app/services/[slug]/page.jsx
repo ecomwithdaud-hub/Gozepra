@@ -20,6 +20,10 @@ import { ColdOutreachSection } from "@/components/sections/cold-outreach-section
 import { serviceIconMap } from "@/components/shared/service-card";
 import { CyberCircuitBackground } from "@/components/ui/CyberCircuitBackground";
 import { TiltCard } from "@/components/ui/TiltCard";
+import { SmartImage } from "@/components/media/SmartImage";
+import { LoopVideo } from "@/components/media/LoopVideo";
+import { ZepMascot } from "@/components/playful/ZepMascot";
+import { SpeechBubble } from "@/components/playful/SpeechBubble";
 import { services } from "@/lib/site";
 import { ALL_TECH_STACK } from "@/lib/techStackData";
 
@@ -109,6 +113,15 @@ export default async function ServiceDetailPage({ params }) {
 
   if (!service) notFound();
 
+  const serviceIndex = Math.max(0, services.findIndex((item) => item.slug === slug));
+  const serviceAssetKey = `service-${String(serviceIndex + 1).padStart(2, "0")}`;
+  const videoKey =
+    slug === "ai-agents"
+      ? "v5-chatbot-reply"
+      : slug === "saas-development" || slug === "mobile-app-development"
+      ? "v8-app-idea"
+      : null;
+
   const Icon = serviceIconMap[service.icon];
   const enginePreview =
     service.technologies?.slice(0, 4).join(" • ") || "Next.js • TypeScript • Cloud";
@@ -179,31 +192,43 @@ export default async function ServiceDetailPage({ params }) {
                   See Live Builds
                 </Link>
               </div>
+
+              {/* Zep Explains Callout */}
+              <div className="mt-6 flex items-center gap-3">
+                <ZepMascot pose="pointing" size={56} animate={false} />
+                <SpeechBubble tail="left" className="border-2 border-slate-900 text-xs font-medium shadow-[3px_3px_0px_#0f172a]">
+                  <strong className="text-blue-700">Zep explains:</strong> {service.shortDescription}
+                </SpeechBubble>
+              </div>
             </div>
 
             {/* Hero Visual Preview */}
-            <div className="lg:col-span-5">
-              <TiltCard className="rounded-3xl">
-                <div className="overflow-hidden rounded-3xl border border-slate-200 bg-slate-900 p-2 shadow-2xl">
-                  <div className="flex items-center justify-between px-3 py-2 text-xs text-slate-400">
-                    <div className="flex items-center gap-1.5">
-                      <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
-                      <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
-                    </div>
-                    <span className="font-mono text-[11px] text-cyan-300">
-                      {service.title}
-                    </span>
+            <div className="space-y-4 lg:col-span-5">
+              <div className="overflow-hidden rounded-3xl border-[3px] border-slate-900 bg-slate-900 p-2 shadow-[5px_5px_0px_#0f172a]">
+                <div className="flex items-center justify-between px-3 py-2 text-xs text-slate-400">
+                  <div className="flex items-center gap-1.5">
+                    <span className="h-2.5 w-2.5 rounded-full bg-rose-500/80" />
+                    <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
+                    <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                   </div>
-                  <div className="aspect-[16/10] w-full overflow-hidden rounded-2xl bg-slate-950">
-                    <img
-                      src={heroVisual}
-                      alt={`${service.title} showcase preview`}
-                      className="h-full w-full object-cover object-top"
-                    />
-                  </div>
+                  <span className="font-mono text-[11px] text-cyan-300">
+                    {service.title}
+                  </span>
                 </div>
-              </TiltCard>
+                <div className="aspect-[16/10] w-full overflow-hidden rounded-2xl bg-slate-950">
+                  <SmartImage
+                    assetKey={serviceAssetKey}
+                    src={heroVisual}
+                    alt={`${service.title} illustration`}
+                    fallbackPose="happy"
+                    fallbackLabel={service.title}
+                    className="h-full w-full object-cover object-top"
+                  />
+                </div>
+              </div>
+              {videoKey && (
+                <LoopVideo assetKey={videoKey} label={`${service.title} preview`} fallbackPose="thumbs-up" />
+              )}
             </div>
           </div>
         </div>

@@ -4,9 +4,9 @@ import { PortfolioPreview } from "@/components/sections/portfolio-preview";
 import { UsaDemoShowcase } from "@/components/sections/usa-demo-showcase";
 
 export const metadata = {
-  title: "Website Development | 24+ Live Client Demo Websites & Web Platforms",
+  title: "Website Development | 28 Sample Industry Demos & Web Platforms",
   description:
-    "Explore Zepra Tech website development work across 24 live US industry demo websites, client deployments, premium frontend showcases, ecommerce builds, and launch-ready web systems.",
+    "Explore Zepra Tech website development work across 28 interactive industry demo websites, custom frontend showcases, ecommerce builds, and launch-ready web systems.",
 };
 
 export default function WebsiteDevelopmentPage() {
@@ -17,7 +17,7 @@ export default function WebsiteDevelopmentPage() {
       <PortfolioPreview showCta={true} />
       <AeoStructuredAnswers
         pageUrl="https://gozepra.tech/website-development"
-        pageTitle="Website Development Portfolio & 24 Live USA Demo Websites | Zepra Tech"
+        pageTitle="Website Development Portfolio & 28 Sample Industry Demos | Zepra Tech"
       />
     </>
   );

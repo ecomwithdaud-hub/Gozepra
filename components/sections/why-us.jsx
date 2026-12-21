@@ -12,6 +12,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { useLanguage } from "@/components/providers/language-provider";
+import { CharacterGuide } from "@/components/playful/CharacterGuide";
 import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 
 const accreditationsIcons = [Award, Landmark, Building2];
@@ -25,17 +26,17 @@ export function WhyUs() {
   const accreditationsList = Array.isArray(content?.accreditations)
     ? content.accreditations
     : [
-        "ISO Certified (Quality Standards)",
-        "FBR Approved (Pakistan)",
-        "Registered LLC (United States)",
+        "Quality-First Engineering",
+        "Transparent Delivery & Ownership",
+        "Pakistan & Global Reach",
       ];
 
   const metricsList = Array.isArray(content?.metrics)
     ? content.metrics
     : [
-        { value: "50+", label: "Projects Delivered" },
-        { value: "30+", label: "Software & Web Builds" },
-        { value: "20+", label: "SaaS & E-Commerce Systems" },
+        { value: "15", label: "Core Software & Growth Services" },
+        { value: "3", label: "Co-Founder-Led Delivery Pods" },
+        { value: "5", label: "Structured Delivery Phases" },
         { value: "PK + Global", label: "Built for Pakistan & International Clients" },
       ];
 
@@ -52,23 +53,23 @@ export function WhyUs() {
         {
           title: "Secure & Scalable Infrastructure",
           image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80",
-          tag: "ISO Quality • 99.9% Uptime",
+          tag: "Cloud-Native • Security",
           description:
-            "ISO-compliant security, robust performance, and zero downtime, built to support your business as it grows.",
+            "Security-conscious architecture, reliable performance, and clean cloud deployments built to support your business as it grows.",
         },
         {
           title: "Growth-Focused Execution",
           image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80",
-          tag: "+340% Sales • ROI-Driven",
+          tag: "Conversion • Analytics",
           description:
             "Digital marketing, conversion rate optimization, and revenue-driven performance focused on measurable progress.",
         },
         {
           title: "Dedicated Client Partnership",
           image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80",
-          tag: "Direct Dev • 24/7 Support",
+          tag: "Direct Dev • Support",
           description:
-            "Direct developer communication, fast sprint cycles, and 24/7 support keep your team moving with confidence.",
+            "Direct developer communication, fast sprint cycles, and dedicated support keep your team moving with confidence.",
         },
       ];
 
@@ -84,7 +85,8 @@ export function WhyUs() {
               {content?.eyebrow || "WHY CHOOSE US"}
             </div>
             <h2 className="mt-4 font-display text-3xl font-semibold leading-tight text-slate-900 sm:text-4xl lg:text-5xl">
-              {content?.title || "Built for trust, speed, and real business outcomes."}
+              Why people hire us{" "}
+              <span className="text-blue-600">(besides our charm)</span>
             </h2>
             <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
               {content?.description || "Proven engineering and digital execution designed to scale your revenue worldwide."}
@@ -226,6 +228,16 @@ export function WhyUs() {
               </article>
             );
           })}
+        </div>
+        <div className="mt-8 flex justify-end">
+          <CharacterGuide
+            avatarId={9}
+            name="Delivery Guide"
+            sticker="PLAIN ENGLISH"
+            badge="🤝"
+            align="right"
+            message="No disappearing freelancers—you talk directly to the people designing and coding your project."
+          />
         </div>
       </div>
     </section>

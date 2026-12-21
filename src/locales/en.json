@@ -16,7 +16,9 @@
     "websiteDevelopmentDescription": "Live website deployments, frontend builds, and client-ready web delivery.",
     "caseStudiesDescription": "Detailed engineering case studies, measurable business outcomes, and architecture breakdowns.",
     "socialMediaMarketingDescription": "Campaign examples, reporting snapshots, and growth marketing work.",
-    "thumbnailDesigningDescription": "YouTube thumbnail concepts, bold covers, and visual storytelling layouts."
+    "thumbnailDesigningDescription": "YouTube thumbnail concepts, bold covers, and visual storytelling layouts.",
+    "blog": "Blog",
+    "memes": "Memes"
   },
   "hero": {
     "eyebrow": "Cloud-native software, SaaS, mobile apps, AI automation & digital marketing",
@@ -508,9 +510,9 @@
       "title": "Built for trust, speed, and real business outcomes.",
       "description": "Proven engineering and digital execution designed to scale your revenue worldwide.",
       "accreditations": [
-        "ISO Certified (Quality Standards)",
-        "FBR Approved (Pakistan)",
-        "Registered LLC (United States)"
+        "Quality-First Engineering",
+        "Transparent Delivery & Ownership",
+        "Pakistan & Global Reach"
       ],
       "chat": "Let’s chat",
       "metrics": [
@@ -526,7 +528,7 @@
         },
         {
           "title": "Secure & Scalable Infrastructure",
-          "description": "ISO-compliant security, robust performance, and zero downtime, built to support your business as it grows."
+          "description": "Security-conscious architecture, reliable performance, and clean cloud deployments built to scale with your business."
         },
         {
           "title": "Growth-Focused Execution",
@@ -534,58 +536,58 @@
         },
         {
           "title": "Dedicated Client Partnership",
-          "description": "Direct developer communication, fast sprint cycles, and 24/7 support keep your team moving with confidence."
+          "description": "Direct developer communication, fast sprint cycles, and dedicated support keep your team moving with confidence."
         }
       ]
     },
     "testimonials": {
       "eyebrow": "Client trust & reviews",
       "title": "What our global clients say about us.",
-      "description": "Real testimonials from enterprises, startups, and brands across web, AI, e-commerce, and growth marketing.",
+      "description": "Illustrative feedback and project highlights across web, AI, e-commerce, and growth.",
       "items": [
         {
-          "quote": "Zepra Tech built our platform fast. Profile management and paper sharing now run smoothly with zero lag.",
-          "role": "MERN project testimonial",
+          "quote": "Zepra Tech built our platform cleanly. Profile management and paper sharing now run smoothly for our users.",
+          "role": "Sample project feedback",
           "service": "MERN Stack"
         },
         {
-          "quote": "Our Shopify store scaled seamlessly. Customizations sped up mobile checkout and boosted conversions by 35%.",
-          "role": "E-Commerce project",
-          "service": "Shopify Plus"
+          "quote": "Our storefront scaled cleanly with faster mobile navigation and a streamlined checkout experience.",
+          "role": "Illustrative client scenario",
+          "service": "Shopify"
         },
         {
-          "quote": "A custom AI assistant automated 70% of support queries, saving us hundreds of hours each month.",
-          "role": "Customer operations",
+          "quote": "A custom AI assistant handled routine support questions around the clock, freeing our team for complex requests.",
+          "role": "Illustrative client scenario",
           "service": "AI Automation"
         },
         {
-          "quote": "Our complex dashboard became an intuitive SaaS product, and active-user retention increased instantly.",
-          "role": "SaaS product team",
+          "quote": "Our complex dashboard became a clean, intuitive SaaS product with clear onboarding for new users.",
+          "role": "Illustrative client scenario",
           "service": "UI/UX Redesign"
         },
         {
-          "quote": "Organic rankings and lead flow rose within 90 days. The team was strategic and transparent throughout.",
-          "role": "Growth marketing client",
+          "quote": "Search visibility and qualified inbound inquiries improved steadily with transparent weekly reporting.",
+          "role": "Illustrative client scenario",
           "service": "SEO & Growth"
         },
         {
-          "quote": "Our enterprise web app arrived ahead of schedule, with strong architecture, security, and scalability.",
-          "role": "Enterprise product team",
+          "quote": "Our web application launched on schedule with clean architecture, security best practices, and clear documentation.",
+          "role": "Illustrative client scenario",
           "service": "Custom Web App"
         },
         {
-          "quote": "Our cross-platform app feels fast and intuitive, with smooth navigation and clear sprint communication.",
-          "role": "Mobile product team",
+          "quote": "Our cross-platform mobile app feels fast and intuitive, with smooth navigation and clear sprint communication.",
+          "role": "Illustrative client scenario",
           "service": "Mobile App"
         },
         {
-          "quote": "The new cloud and deployment pipeline is faster, with system uptime at 99.9%.",
-          "role": "Cloud platform team",
+          "quote": "The new cloud and deployment pipeline is faster, cleaner, and far easier for our team to maintain.",
+          "role": "Illustrative client scenario",
           "service": "DevOps & Cloud"
         },
         {
           "quote": "Zepra handled design through platform launch under one roof, with clear ownership throughout.",
-          "role": "Brand and digital team",
+          "role": "Illustrative client scenario",
           "service": "Brand Strategy"
         }
       ]

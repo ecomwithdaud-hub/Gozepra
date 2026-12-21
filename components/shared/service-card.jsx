@@ -65,7 +65,7 @@ export function ServiceCard({
       cursorLabel="VIEW SERVICE"
       className="group h-full rounded-3xl"
     >
-      <Card className="relative flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition-all duration-300 hover:border-blue-400 hover:shadow-xl sm:p-7">
+      <Card className="relative flex h-full flex-col overflow-hidden rounded-3xl border-2 border-slate-900 bg-white p-6 shadow-[5px_5px_0px_#0f172a] transition-all duration-300 hover:-translate-y-1 hover:border-blue-600 hover:shadow-[7px_7px_0px_#2563eb] sm:p-7">
         {/* Subtle Ambient Top Border Glow */}
         <div className="pointer-events-none absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-transparent via-blue-500/40 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 

@@ -1,4 +1,5 @@
 import { legalLinks, projectSubLinks, services, siteMeta } from "@/lib/site";
+import { blogPosts } from "@/lib/blog";
 
 export default function sitemap() {
   const coreRoutes = [
@@ -6,10 +7,15 @@ export default function sitemap() {
     "/about",
     "/services",
     "/portfolio",
+    "/blog",
+    "/memes",
+    "/industries/schools",
+    "/industries/real-estate",
     "/contact",
     "/cold-outreaching",
     ...services.map((s) => s.href),
     ...projectSubLinks.map((p) => p.href),
+    ...blogPosts.map((p) => `/blog/${p.slug}`),
     ...legalLinks.map((l) => l.href),
   ];
 

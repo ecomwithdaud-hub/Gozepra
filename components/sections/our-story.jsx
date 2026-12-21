@@ -17,6 +17,7 @@ import {
   Phone,
 } from "lucide-react";
 import { TiltCard } from "@/components/ui/TiltCard";
+import { CharacterGuide } from "@/components/playful/CharacterGuide";
 import { Button } from "@/components/ui/button";
 import { siteMeta } from "@/lib/site";
 
@@ -25,33 +26,33 @@ const leadershipPillars = [
     icon: Zap,
     title: "Speed As A Competitive Weapon",
     description:
-      "We believe sluggish code kills conversions. Every web asset we build is engineered on Next.js 15 with sub-0.8s edge caching, passing strict Google Core Web Vitals with 95+ scores.",
+      "We believe sluggish code kills conversions. Every web asset we build is engineered on modern Next.js with edge caching and clean Core Web Vitals optimization.",
   },
   {
     icon: Code2,
-    title: "Zero Templates, 100% Bespoke Craft",
+    title: "Zero Templates, Bespoke Craft",
     description:
-      "No off-the-shelf bloated WordPress themes. Every line of code, database schema, and interactive animation is crafted tailored to the client's business revenue model.",
+      "No off-the-shelf bloated WordPress themes. Every line of code, database schema, and interactive flow is crafted around your business goals.",
   },
   {
     icon: Cpu,
-    title: "Autonomous AI-First Architecture",
+    title: "AI-Ready Architecture",
     description:
-      "Under Mr. Daud Lashari's direction, we don't just build static pages—we embed intelligent 24/7 AI agents and CRM automation pipelines that capture, qualify, and book leads autonomously.",
+      "Under Mr. Daud Lashari's direction, we don't just build static pages—we embed practical AI assistants and CRM automation pipelines that capture, qualify, and route leads.",
   },
   {
     icon: ShieldCheck,
-    title: "Unconditional Ownership & Transparency",
+    title: "Full Ownership & Transparency",
     description:
-      "You receive 100% ownership of your GitHub source code, design assets, and production keys. No proprietary hostage fees, no hidden markups, and no vendor lock-in.",
+      "You receive full ownership of your GitHub source code, design assets, and production keys. No proprietary hostage fees, no hidden markups, and no vendor lock-in.",
   },
 ];
 
 const impactStats = [
-  { value: "150+", label: "Enterprise & High-Growth Deployments", sub: "Delivered on-time" },
-  { value: "< 0.8s", label: "Average Global Edge Latency", sub: "99+ Lighthouse Mobile" },
-  { value: "14 Days", label: "Average Sprint Deployment Time", sub: "Contractual SLA" },
-  { value: "99.4%", label: "Client Retention & Satisfaction", sub: "Global US/UK/EU client base" },
+  { value: "15", label: "Core Software & Growth Services", sub: "Under one roof" },
+  { value: "Next.js", label: "Modern Edge Architecture", sub: "Mobile-first builds" },
+  { value: "Weekly", label: "Structured Sprint Demos", sub: "Live staging previews" },
+  { value: "PK + Global", label: "Cross-Border Delivery", sub: "US, UK, EU & Pakistan" },
 ];
 
 export function OurStory() {
@@ -76,15 +77,24 @@ export function OurStory() {
           </div>
 
           <h1 className="mt-6 font-display text-4xl font-black tracking-tight text-slate-900 sm:text-6xl sm:leading-[1.15]">
-            Engineered For Market Dominance.{" "}
+            Built For Real Business Growth.{" "}
             <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-600 bg-clip-text text-transparent">
               Led By Mr. Daud Lashari.
             </span>
           </h1>
 
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-slate-600 sm:text-xl sm:leading-relaxed">
-            Zepra Tech was founded on a singular, uncompromising principle: modern enterprises don’t need bloated, slow agencies billing hourly timesheets. They need precision digital weapons built for explosive conversion, extreme speed, and institutional credibility.
+            Zepra Tech was founded on a simple principle: businesses don&apos;t need bloated, slow agencies billing hourly timesheets. They need fast, reliable software, AI tools, and websites built for real inquiries and long-term ownership.
           </p>
+          <div className="mt-6 flex justify-center">
+            <CharacterGuide
+              avatarId={12}
+              name="Story Sidekick"
+              sticker="ABOUT US"
+              badge="📜"
+              message="Scroll down to see how our co-founders run weekly sprints and why you keep full ownership of your code."
+            />
+          </div>
         </div>
 
         {/* Founder Spotlight Card */}
