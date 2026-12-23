@@ -6,9 +6,14 @@ import { CartoonAvatar } from "@/components/playful/CartoonAvatar";
 import { Sticker } from "@/components/playful/Sticker";
 
 export const metadata = {
-  title: "Blog & Memes | Practical Guides on Websites, AI & Software | Zepra Tech",
+  title: {
+    absolute: "Blog & Practical Guides on Web, AI & SEO | Zepra Tech",
+  },
   description:
-    "20 plain-English guides, checklists, and original agency memes on school software, real estate CRMs, AI chatbots, and web development.",
+    "20 plain-English guides, checklists, and original agency memes on school software, real estate CRMs, AI chatbots, and web development by Zepra Tech.",
+  alternates: {
+    canonical: "https://gozepra.tech/blog",
+  },
 };
 
 export default function BlogPage() {

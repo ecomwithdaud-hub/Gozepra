@@ -48,7 +48,7 @@ const ironcladGuarantees = [
     icon: ShieldCheck,
     title: "Weekly Live Milestone Demos",
     description:
-      "We work in transparent 1-to-2 week sprints with live interactive staging demos. You never wait weeks wondering what is happening.",
+      "We work in transparent 1-to-2 week delivery cycles with live interactive staging demos. You never wait weeks wondering what is happening.",
   },
   {
     icon: Sparkles,
@@ -81,7 +81,7 @@ export function DisqualificationManifesto() {
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
-            Elite digital prestige requires uncompromising technical discipline. If you are looking for shortcuts or bottom-barrel pricing, we are the wrong agency for you.
+            Shipping reliable software takes real discipline. If you are looking for rushed templates or cut-corner shortcuts, we are the wrong agency for you.
           </p>
         </div>
 

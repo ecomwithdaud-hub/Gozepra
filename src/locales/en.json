@@ -181,11 +181,11 @@
     },
     "emailOpening": "Your email app is opening with the inquiry details.",
     "budgetOptions": [
-      ",000 – ,000 (Local Market Dominator)",
-      ",000 – ,000 (Enterprise Growth & AI Platform)",
-      ",000 – ,000 (Custom Flagship Platform)",
-      ",000+ (Multi-Market Enterprise)",
-      "Under ,000 (Subject to Review)"
+      "Single-Page / Focused Launch",
+      "Custom Business Website or Portal",
+      "Full-Stack Web App / SaaS / CRM",
+      "AI Automation & Multi-Channel Growth",
+      "Not sure yet — let's scope it together"
     ],
     "timelineOptions": [
       "As soon as possible",

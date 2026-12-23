@@ -171,7 +171,7 @@ export function ContactSection({ showHeader = true }) {
               <div className="mt-4 rounded-2xl border border-dashed border-cyan-500/40 bg-[#0a1638] p-4 text-white">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-300">
                   <span className="flex h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
-                  Not Ready for a Sprint?
+                  Not Ready for a Full Project?
                 </div>
                 <h4 className="mt-1 font-display text-sm font-bold text-white">
                   Request Founder Daud's 5-Minute Video Teardown

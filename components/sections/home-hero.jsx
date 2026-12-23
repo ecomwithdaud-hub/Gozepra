@@ -218,7 +218,7 @@ export function HomeHero() {
           {/* Massive DevCrafter-Style Dual Stroked Display Headline */}
           <div className="mt-5 select-none sm:mt-6">
             <div className="font-display text-[clamp(2.5rem,11vw,7.4rem)] font-black uppercase leading-[0.9] tracking-tight text-slate-900 drop-shadow-sm">
-              DIGITAL
+              BUILT
             </div>
             <div
               className="font-display text-[clamp(2.5rem,11vw,7.4rem)] font-black uppercase leading-[0.92] tracking-tight text-transparent"
@@ -226,14 +226,14 @@ export function HomeHero() {
                 WebkitTextStroke: "2px rgba(37, 99, 235, 0.85)",
               }}
             >
-              PRESTIGE
+              TO SHIP
             </div>
           </div>
 
           {/* Subtitle Headline & Description + Zep Mascot */}
           <div className="mt-4 flex flex-col items-center justify-center gap-4 sm:mt-5 lg:flex-row">
             <h1 className="max-w-3xl text-balance font-display text-xl font-bold leading-snug text-slate-900 sm:text-3xl lg:text-4xl">
-              Your business deserves better than a{" "}
+              Zepra Tech: Because your business deserves better than a{" "}
               <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-600 bg-clip-text text-transparent">
                 sad website.
               </span>
@@ -250,7 +250,7 @@ export function HomeHero() {
           </div>
 
           <p className="mx-auto mt-3 max-w-2xl text-xs leading-relaxed text-slate-600 sm:mt-4 sm:text-base lg:text-lg">
-            We build websites, AI automation, SaaS products and mobile apps for schools, real estate and growing businesses.
+            We build fast websites, AI bots, SaaS tools, and mobile apps for schools, real estate, and teams tired of slow agencies.
           </p>
 
           {/* Floating Pill CTA Bar */}

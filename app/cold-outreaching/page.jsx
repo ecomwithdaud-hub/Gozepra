@@ -54,7 +54,7 @@ const channels = [
     title: "SMS Outreach Campaigns",
     subtitle: "High-Intent Direct Response & Follow-Up Workflows",
     description:
-      "Direct SMS outreach designed for high visibility and rapid replies. We build targeted, 10DLC-compliant text messaging sequences that initiate authentic conversations, re-engage cold leads, and drive quick appointments for time-sensitive offers.",
+      "Direct SMS outreach designed for high visibility and rapid replies. We build targeted, 10DLC-compliant text messaging sequences that initiate authentic conversations, re-engage cold leads, and drive quick appointments for time-sensitive campaigns.",
     highlights: [
       "10DLC brand registration & carrier compliance management",
       "Hyper-personalized 1-on-1 SMS conversation triggers",
@@ -73,7 +73,7 @@ const channels = [
       "Secondary domain architecture & automated mailbox warming",
       "Deep personalization by industry, tech stack, and pain points",
       "Salesforce CRM integration for automated lead logging & status tracking",
-      "A/B subject line, offer hook, and call-to-action experimentation",
+      "A/B subject line, value hook, and call-to-action experimentation",
       "Deliverability-focused inbox placement with dedicated sending domains",
     ],
   },
@@ -98,7 +98,7 @@ const intelligenceTools = [
   {
     name: "Salesforce",
     category: "CRM Pipeline & Deal Flow",
-    useCase: "Automated lead synchronization, status workflows, and ROI tracking",
+    useCase: "Automated lead synchronization, status workflows, and pipeline tracking",
   },
   {
     name: "RingCentral",

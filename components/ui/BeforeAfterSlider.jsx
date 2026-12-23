@@ -111,7 +111,7 @@ export function BeforeAfterSlider() {
             <div className="w-[calc(100vw-3rem)] max-w-5xl sm:w-[800px]">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rose-900/60 pb-3 sm:pb-4">
                 <span className="rounded-full border border-rose-500/40 bg-rose-950/60 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-rose-300 sm:px-3 sm:text-xs">
-                  Before // Generic $300 Template
+                  Before // Generic Template
                 </span>
                 <span className="font-display text-sm font-bold text-rose-400 sm:text-2xl">
                   52/100 Mobile Score

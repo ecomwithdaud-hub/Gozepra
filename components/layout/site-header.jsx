@@ -16,6 +16,7 @@ import { usePathname, useRouter } from "next/navigation";
 
 import { Logo } from "@/components/shared/logo";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
+import { SiteSearch } from "@/components/layout/site-search";
 import { useLanguage } from "@/components/providers/language-provider";
 import { Button } from "@/components/ui/button";
 import { navItems } from "@/lib/site";
@@ -309,6 +310,8 @@ export function SiteHeader() {
           </nav>
 
           <div className="flex shrink-0 items-center gap-1 sm:gap-1.5 xl:gap-2">
+            <SiteSearch />
+
             <div className="hidden items-center gap-2 lg:flex">
               <Button asChild className="group h-9 shrink-0 whitespace-nowrap bg-blue-600 hover:bg-blue-500 px-3.5 text-xs font-bold text-white shadow-md shadow-blue-500/30 xl:h-10 xl:px-4 xl:text-sm">
                 <Link href="/contact">

@@ -185,7 +185,7 @@ const INDUSTRY_PROFILES = [
     plainExplanation:
       "If you do understand technology, you will appreciate our craftsmanship: Next.js 15 App Router, React Server Components, sub-0.8s edge caching, custom LLM fine-tuning, autonomous CRM agents, and bank-grade data security.",
     whatWeDeliver: [
-      "100% bespoke Next.js 15 & Tailwind CSS codebases",
+      "100% custom Next.js 15 & Tailwind CSS codebases",
       "Autonomous AI bots & CRM pipeline integrations",
       "Multi-region edge hosting with 99+ Google Lighthouse scores",
       "Full GitHub source code ownership with zero proprietary lock-in",

@@ -24,7 +24,8 @@ import { SmartImage } from "@/components/media/SmartImage";
 import { LoopVideo } from "@/components/media/LoopVideo";
 import { ZepMascot } from "@/components/playful/ZepMascot";
 import { SpeechBubble } from "@/components/playful/SpeechBubble";
-import { services } from "@/lib/site";
+import { services, siteMeta } from "@/lib/site";
+import { serviceSeoMap } from "@/lib/service-seo";
 import { ALL_TECH_STACK } from "@/lib/techStackData";
 
 const defaultFourStepProcess = [
@@ -68,11 +69,11 @@ const defaultIconBenefits = [
   {
     icon: Layers,
     title: "Modular & API-First",
-    description: "Seamlessly connects with your CRM, billing, AI models, and internal tools.",
+    description: "Connects cleanly with your CRM, billing, AI models, and internal tools.",
   },
   {
     icon: Rocket,
-    title: "Rapid Weekly Sprints",
+    title: "Rapid Weekly Delivery",
     description: "Predictable milestones and live staging previews from week one.",
   },
 ];
@@ -99,12 +100,46 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const service = services.find((item) => item.slug === slug);
 
-  return service
-    ? {
-        title: `${service.title} | Cloud-Native Software & AI`,
-        description: service.shortDescription,
-      }
-    : {};
+  if (!service) return {};
+
+  const seo = serviceSeoMap[slug];
+  const title = seo?.title || `${service.title} | Zepra Tech`;
+  const description = seo?.description || service.shortDescription;
+  const canonicalUrl = `${siteMeta.url}/services/${slug}`;
+
+  return {
+    title: {
+      absolute: title,
+    },
+    description,
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
+    openGraph: {
+      title,
+      description,
+      url: canonicalUrl,
+      type: "website",
+      images: [
+        {
+          url: "/assets/img/og-share.jpg",
+          width: 1200,
+          height: 630,
+          alt: `${service.title} — Zepra Tech`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/assets/img/og-share.jpg"],
+    },
+  };
 }
 
 export default async function ServiceDetailPage({ params }) {
@@ -116,11 +151,54 @@ export default async function ServiceDetailPage({ params }) {
   const serviceIndex = Math.max(0, services.findIndex((item) => item.slug === slug));
   const serviceAssetKey = `service-${String(serviceIndex + 1).padStart(2, "0")}`;
   const videoKey =
-    slug === "ai-agents"
+    slug === "ai-agents-bots"
       ? "v5-chatbot-reply"
       : slug === "saas-development" || slug === "mobile-app-development"
       ? "v8-app-idea"
       : null;
+
+  const seo = serviceSeoMap[slug];
+  const pageUrl = `${siteMeta.url}/services/${slug}`;
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `${pageUrl}#service`,
+        name: seo?.h1 || service.title,
+        serviceType: service.title,
+        description: seo?.description || service.shortDescription,
+        url: pageUrl,
+        provider: {
+          "@id": "https://gozepra.tech/#organization",
+        },
+        areaServed: ["United States", "Pakistan", "Middle East", "Europe", "Canada", "Global"],
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: siteMeta.url,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Services",
+            item: `${siteMeta.url}/services`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: service.title,
+            item: pageUrl,
+          },
+        ],
+      },
+    ],
+  };
 
   const Icon = serviceIconMap[service.icon];
   const enginePreview =
@@ -135,6 +213,10 @@ export default async function ServiceDetailPage({ params }) {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
       {/* Hero with Visual Showcase */}
       <section className="relative isolate overflow-hidden border-b border-slate-200 bg-white py-14 text-slate-900 sm:py-20">
         <CyberCircuitBackground />
@@ -147,6 +229,10 @@ export default async function ServiceDetailPage({ params }) {
             aria-label="Breadcrumb"
             className="mb-6 flex items-center gap-2 text-sm text-slate-500"
           >
+            <Link href="/" className="transition-colors hover:text-blue-600">
+              Home
+            </Link>
+            <ChevronRight aria-hidden="true" className="h-4 w-4" />
             <Link href="/services" className="transition-colors hover:text-blue-600">
               Services
             </Link>
@@ -169,7 +255,7 @@ export default async function ServiceDetailPage({ params }) {
               </div>
 
               <h1 className="mt-5 font-display text-3xl font-bold leading-tight text-slate-900 sm:text-5xl">
-                {service.title}
+                {seo?.h1 || service.title}
               </h1>
               <p className="mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
                 {service.fullDescription}
@@ -344,7 +430,7 @@ export default async function ServiceDetailPage({ params }) {
                 4-Step Delivery Process
               </h2>
               <p className="mt-1 text-sm text-slate-600 sm:text-base">
-                Predictable engineering sprints from architecture to production launch.
+                Predictable engineering cycles from architecture to production launch.
               </p>
             </div>
             <Link

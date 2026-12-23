@@ -6,9 +6,14 @@ import { CartoonAvatar } from "@/components/playful/CartoonAvatar";
 import { LoopVideo } from "@/components/media/LoopVideo";
 
 export const metadata = {
-  title: "Business memes for agencies, schools and real estate | Zepra Tech",
+  title: {
+    absolute: "Tech, School & Real Estate Agency Memes | Zepra Tech",
+  },
   description:
-    "Original software, school, real estate, and AI automation memes from Zepra Tech.",
+    "Original software, school portal, real estate CRM, and AI automation memes from Zepra Tech.",
+  alternates: {
+    canonical: "https://gozepra.tech/memes",
+  },
 };
 
 const MEMES = [

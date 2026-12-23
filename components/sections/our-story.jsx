@@ -30,9 +30,9 @@ const leadershipPillars = [
   },
   {
     icon: Code2,
-    title: "Zero Templates, Bespoke Craft",
+    title: "Zero Templates, Custom Code",
     description:
-      "No off-the-shelf bloated WordPress themes. Every line of code, database schema, and interactive flow is crafted around your business goals.",
+      "No bloated WordPress themes. Every line of code, database schema, and interactive flow is written around your actual workflow.",
   },
   {
     icon: Cpu,
@@ -77,9 +77,9 @@ export function OurStory() {
           </div>
 
           <h1 className="mt-6 font-display text-4xl font-black tracking-tight text-slate-900 sm:text-6xl sm:leading-[1.15]">
-            Built For Real Business Growth.{" "}
+            About Zepra Tech —{" "}
             <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-600 bg-clip-text text-transparent">
-              Led By Mr. Daud Lashari.
+              Led By Daud Ali Lashari.
             </span>
           </h1>
 
@@ -92,7 +92,7 @@ export function OurStory() {
               name="Story Sidekick"
               sticker="ABOUT US"
               badge="📜"
-              message="Scroll down to see how our co-founders run weekly sprints and why you keep full ownership of your code."
+              message="Scroll down to see how our co-founders run weekly delivery cycles and why you keep full ownership of your code."
             />
           </div>
         </div>
