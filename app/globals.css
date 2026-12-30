@@ -356,3 +356,79 @@ body{
 .scrollbar-thin::-webkit-scrollbar-thumb:hover {
   background: rgba(37, 99, 235, 0.6);
 }
+
+/* Liquid Glass Navbar System */
+.liquid-glass-nav {
+  background-color: rgba(7, 15, 36, 0.64);
+  -webkit-backdrop-filter: blur(14px) saturate(155%);
+  backdrop-filter: blur(14px) saturate(155%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 10px 32px rgba(2, 6, 23, 0.36);
+  transition: background-color 300ms ease, border-color 300ms ease, box-shadow 300ms ease;
+}
+
+.liquid-glass-nav-scrolled {
+  background-color: rgba(7, 15, 36, 0.84);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 14px 38px rgba(2, 6, 23, 0.5);
+}
+
+.liquid-glass-menu {
+  background-color: rgba(7, 15, 36, 0.88);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  backdrop-filter: blur(16px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 20px 50px rgba(2, 6, 23, 0.58);
+}
+
+/* Edge-only SVG refraction on desktop Chromium; center behind text stays clean */
+.liquid-glass-edge {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  @supports (backdrop-filter: url(#zepra-liquid-glass)) {
+    .liquid-glass-edge {
+      display: block;
+      -webkit-backdrop-filter: url(#zepra-liquid-glass) blur(14px) saturate(165%);
+      backdrop-filter: url(#zepra-liquid-glass) blur(14px) saturate(165%);
+      -webkit-mask-image: linear-gradient(to right, #000 0%, transparent 10%, transparent 90%, #000 100%);
+      mask-image: linear-gradient(to right, #000 0%, transparent 10%, transparent 90%, #000 100%);
+    }
+  }
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .liquid-glass-nav,
+  .liquid-glass-nav-scrolled,
+  .liquid-glass-menu {
+    background-color: rgba(7, 15, 36, 0.96);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass-nav,
+  .liquid-glass-nav-scrolled,
+  .liquid-glass-menu {
+    background-color: #070f24;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .liquid-glass-edge {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-glass-nav,
+  .liquid-glass-nav-scrolled,
+  .liquid-glass-menu {
+    transition: none !important;
+  }
+}

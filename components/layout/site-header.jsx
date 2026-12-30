@@ -101,51 +101,27 @@ export function SiteHeader() {
   const [expandedNavItem, setExpandedNavItem] = useState(null);
   const [scrolled, setScrolled] = useState(false);
   const navRef = useRef(null);
-  const progressRef = useRef(null);
-  const scrolledRef = useRef(false);
+  const sentinelRef = useRef(null);
   const [pill, setPill] = useState({ left: 0, width: 0, visible: false, snap: true });
 
   useEffect(() => {
     setIsOpen(false);
   }, [pathname]);
 
-  // Shrinks the header a little after scrolling and tracks how far down the page you are.
+  // Toggles scrolled state using IntersectionObserver on a top sentinel (no per-pixel scroll updates).
   useEffect(() => {
-    let frame = 0;
+    const sentinel = sentinelRef.current;
+    if (!sentinel || typeof IntersectionObserver === "undefined") return;
 
-    const update = () => {
-      const y = window.scrollY;
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      const nextScrolled = y > 12;
-      const progress = max > 0 ? Math.min(1, y / max) : 0;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setScrolled(!entry.isIntersecting);
+      },
+      { threshold: 0 }
+    );
 
-      if (scrolledRef.current !== nextScrolled) {
-        scrolledRef.current = nextScrolled;
-        setScrolled(nextScrolled);
-      }
-
-      progressRef.current?.style.setProperty(
-        "transform",
-        `translate3d(0, 0, 0) scaleX(${progress})`,
-      );
-      frame = 0;
-    };
-
-    const scheduleUpdate = () => {
-      if (frame === 0) {
-        frame = window.requestAnimationFrame(update);
-      }
-    };
-
-    update();
-    window.addEventListener("scroll", scheduleUpdate, { passive: true });
-    window.addEventListener("resize", scheduleUpdate, { passive: true });
-
-    return () => {
-      window.removeEventListener("scroll", scheduleUpdate);
-      window.removeEventListener("resize", scheduleUpdate);
-      if (frame !== 0) window.cancelAnimationFrame(frame);
-    };
+    observer.observe(sentinel);
+    return () => observer.disconnect();
   }, [pathname]);
 
   // Moves the soft highlight under whichever nav item is hovered or focused.
@@ -168,15 +144,45 @@ export function SiteHeader() {
 
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 bg-transparent px-1.5 sm:px-3 pt-2 sm:pt-4 pointer-events-none">
-      <div className="w-full max-w-[1380px] mx-auto px-1 sm:px-4 pointer-events-none">
-        <div
-          style={{ backgroundColor: "#070f24" }}
-          className={cn(
-            "pointer-events-auto relative mx-auto flex w-full items-center justify-between gap-1.5 sm:gap-2 rounded-full border border-slate-800 bg-[#070f24] px-2.5 py-1.5 shadow-[0_8px_32px_rgba(0,0,0,0.5)] backdrop-blur-xl [backface-visibility:hidden] transition-all duration-300 sm:px-4 sm:py-2.5 xl:gap-3 xl:px-5 text-white",
-            scrolled ? "py-1.5 sm:py-2 shadow-2xl border-slate-700/80" : "py-2 sm:py-2.5",
-          )}
-        >
+    <>
+      {/* 1px top sentinel for IntersectionObserver scroll detection */}
+      <div ref={sentinelRef} aria-hidden="true" className="pointer-events-none absolute left-0 top-0 h-3 w-px" />
+
+      {/* Subtle SVG edge displacement filter for Chromium liquid glass */}
+      <svg aria-hidden="true" className="pointer-events-none fixed h-0 w-0 overflow-hidden">
+        <defs>
+          <filter id="zepra-liquid-glass" x="0%" y="0%" width="100%" height="100%">
+            <feTurbulence
+              type="fractalNoise"
+              baseFrequency="0.015 0.03"
+              numOctaves="2"
+              seed="7"
+              result="noise"
+            />
+            <feDisplacementMap
+              in="SourceGraphic"
+              in2="noise"
+              scale="6"
+              xChannelSelector="R"
+              yChannelSelector="G"
+            />
+          </filter>
+        </defs>
+      </svg>
+
+      <header className="fixed inset-x-0 top-0 z-50 bg-transparent px-1.5 sm:px-3 pt-2 sm:pt-4 pointer-events-none">
+        <div className="w-full max-w-[1380px] mx-auto px-1 sm:px-4 pointer-events-none">
+          <div
+            className={cn(
+              "liquid-glass-nav pointer-events-auto relative mx-auto flex w-full items-center justify-between gap-1.5 sm:gap-2 rounded-full px-2.5 py-1.5 [backface-visibility:hidden] transition-all duration-300 motion-reduce:transition-none sm:px-4 sm:py-2.5 xl:gap-3 xl:px-5 text-white",
+              scrolled ? "liquid-glass-nav-scrolled py-1.5 sm:py-2" : "py-2 sm:py-2.5",
+            )}
+          >
+            {/* Edge-only liquid refraction overlay (center behind text remains clean) */}
+            <span
+              aria-hidden="true"
+              className="liquid-glass-edge pointer-events-none absolute inset-0 rounded-full"
+            />
           <Link href="/" aria-label="Zepra Tech home" className="shrink-0 flex items-center">
             <Logo compact dark className="gap-2 sm:gap-3 scale-90 sm:scale-100 origin-left" />
           </Link>
@@ -236,8 +242,8 @@ export function SiteHeader() {
                         )}
                       />
                     </button>
-                    <div className="invisible absolute left-0 top-full z-[9999] isolate w-[min(460px,94vw)] translate-y-2 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
-                      <div className="relative isolate z-[9999] rounded-2xl border border-slate-800 bg-[#070f24] p-3.5 shadow-[0_20px_50px_rgba(0,0,0,0.6)] text-white">
+                    <div className="invisible absolute left-0 top-full z-[9999] isolate w-[min(460px,94vw)] translate-y-2 pt-3 opacity-0 transition-all duration-200 motion-reduce:transition-none group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+                      <div className="liquid-glass-menu relative isolate z-[9999] rounded-2xl p-3.5 text-white">
                         
                         {isServicesMenu && (
                           <div className="mb-2.5 flex items-center justify-between rounded-xl border border-slate-800 bg-[#0a1638] px-3.5 py-2">
@@ -336,23 +342,16 @@ export function SiteHeader() {
           <div
             aria-hidden="true"
             className={cn(
-              "pointer-events-none absolute inset-x-7 bottom-0 h-[2px] overflow-hidden rounded-full transition-opacity duration-300",
+              "pointer-events-none absolute inset-x-7 bottom-0 h-[2px] overflow-hidden rounded-full transition-opacity duration-300 motion-reduce:transition-none",
               scrolled ? "opacity-100" : "opacity-0",
             )}
           >
-            <div
-              ref={progressRef}
-              className="h-full origin-left transform-gpu will-change-transform bg-gradient-to-r from-brand-blue to-brand-cyan"
-              style={{ transform: "translate3d(0, 0, 0) scaleX(0)" }}
-            />
+            <div className="h-full w-full bg-gradient-to-r from-brand-blue/60 via-brand-cyan/70 to-brand-blue/60" />
           </div>
         </div>
 
         {isOpen ? (
-          <div
-            style={{ backgroundColor: "#070f24" }}
-            className="pointer-events-auto mt-2 max-h-[82vh] overflow-y-auto rounded-3xl border border-slate-800 bg-[#070f24] p-3.5 text-white shadow-2xl backdrop-blur-2xl sm:p-5 lg:hidden"
-          >
+          <div className="liquid-glass-menu pointer-events-auto mt-2 max-h-[82vh] overflow-y-auto rounded-3xl p-3.5 text-white sm:p-5 lg:hidden">
             <nav className="flex flex-col gap-1.5">
               {navItems.map((item) => {
                 const isActive = isItemActive(item, pathname);
@@ -452,5 +451,6 @@ export function SiteHeader() {
         ) : null}
       </div>
     </header>
+    </>
   );
 }
