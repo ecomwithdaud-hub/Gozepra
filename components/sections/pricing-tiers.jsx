@@ -40,7 +40,7 @@ export function PricingTiers() {
             </SpeechBubble>
 
             <h2 className="mt-6 font-display text-3xl font-black tracking-tight text-white sm:text-5xl">
-              Every project is scoped to what you actually need
+              Every project is scoped to what you actually need.
             </h2>
 
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">

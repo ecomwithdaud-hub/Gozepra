@@ -57,7 +57,7 @@ const hubTabs = [
   {
     id: "growth-creative",
     label: "SEO, Marketing & Growth Proof",
-    badge: "SEO / Ads / ROI",
+    badge: "SEO / Ads / Growth",
     icon: Megaphone,
   },
 ];
@@ -104,7 +104,7 @@ export function UnifiedPortfolioHub() {
             </h1>
 
             <p className="mx-auto mt-4 max-w-3xl text-sm leading-7 text-slate-600 sm:text-base">
-              Explore our complete body of work in one place: 24 interactive US industry demo websites, production client deployments, full-stack architecture case studies, and growth marketing proof.
+              Real code we&apos;ve shipped in one place: 28 interactive industry demos, live client builds, full-stack architecture breakdowns, and campaign proof.
             </p>
           </div>
 

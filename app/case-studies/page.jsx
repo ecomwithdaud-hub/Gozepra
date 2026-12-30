@@ -58,7 +58,7 @@ export default function CaseStudiesPage() {
         pageUrl="https://gozepra.tech/case-studies"
         pageTitle="Enterprise Engineering Case Studies | Zepra Tech"
         aiSummaryTitle="How Zepra Tech Delivers Measurable Case Study Outcomes"
-        aiSummaryBody="Every Zepra Tech engagement begins with conversion architecture, technical speed benchmarks, and clear KPI tracking—ensuring our custom web platforms, AI agents, and e-commerce builds generate verifiable business ROI."
+        aiSummaryBody="Every Zepra Tech engagement begins with conversion architecture, technical speed benchmarks, and clear KPI tracking—ensuring our custom web platforms, AI agents, and e-commerce builds generate measurable business outcomes."
       />
       <ContactSection showHeader={false} />
     </>

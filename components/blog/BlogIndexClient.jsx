@@ -48,6 +48,8 @@ export function BlogIndexClient({ posts }) {
               <BlogCover
                 category={featured.category}
                 title={featured.title}
+                coverImage={featured.coverImage}
+                imageAlt={featured.imageAlt}
                 pose="happy"
                 sticker="FEATURED"
                 className="h-full rounded-none"
@@ -151,6 +153,8 @@ export function BlogIndexClient({ posts }) {
                     <BlogCover
                       category={post.category}
                       title={post.title}
+                      coverImage={post.coverImage}
+                      imageAlt={post.imageAlt}
                       pose="happy"
                       sticker={post.category}
                       className="h-full rounded-none"

@@ -8,7 +8,7 @@ const BENEFIT_CARDS = [
   {
     icon: Rocket,
     title: "Ship faster",
-    description: "AI-accelerated software sprints cut months down to days.",
+    description: "AI-accelerated software workflows cut months down to days.",
     accent: "text-blue-600 bg-blue-50 border-blue-200",
   },
   {

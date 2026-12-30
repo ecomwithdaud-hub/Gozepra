@@ -42,10 +42,10 @@ export const serviceIconMap = {
 };
 
 const capabilityProfiles = [
-  { scalability: 98, performance: 99, roi: 96 },
-  { scalability: 96, performance: 97, roi: 98 },
-  { scalability: 95, performance: 96, roi: 99 },
-  { scalability: 94, performance: 98, roi: 95 },
+  { scalability: 98, performance: 99, reliability: 96 },
+  { scalability: 96, performance: 97, reliability: 98 },
+  { scalability: 95, performance: 96, reliability: 99 },
+  { scalability: 94, performance: 98, reliability: 95 },
 ];
 
 export function ServiceCard({
@@ -127,10 +127,10 @@ export function ServiceCard({
               </div>
               <div className="rounded-xl border border-slate-100 bg-slate-50 p-2">
                 <p className="text-[9px] font-bold uppercase tracking-wider text-slate-400">
-                  ROI
+                  Reliability
                 </p>
                 <p className="font-mono text-xs font-black text-emerald-600">
-                  +{profile.roi}%
+                  {profile.reliability}%
                 </p>
               </div>
             </div>

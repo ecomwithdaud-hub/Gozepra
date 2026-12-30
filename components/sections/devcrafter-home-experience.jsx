@@ -31,7 +31,7 @@ const signatureServices = [
     description:
       "Cloud-native custom software, enterprise portals, APIs, and mission-critical systems built for speed, security, and scale.",
     href: "/services/software-development",
-    stats: { scalability: 99, performance: 99, roi: 98 },
+    stats: { scalability: 99, performance: 99, reliability: 98 },
   },
   {
     number: "02",
@@ -40,7 +40,7 @@ const signatureServices = [
     description:
       "Multi-tenant SaaS products engineered from MVP to scale with billing, authentication, real-time analytics, and embedded AI.",
     href: "/services/saas-development",
-    stats: { scalability: 99, performance: 98, roi: 99 },
+    stats: { scalability: 99, performance: 98, reliability: 99 },
   },
   {
     number: "03",
@@ -49,7 +49,7 @@ const signatureServices = [
     description:
       "High-performance iOS and Android mobile apps with offline sync, push notifications, biometrics, and cloud backends.",
     href: "/services/mobile-app-development",
-    stats: { scalability: 98, performance: 98, roi: 97 },
+    stats: { scalability: 98, performance: 98, reliability: 97 },
   },
   {
     number: "04",
@@ -58,7 +58,7 @@ const signatureServices = [
     description:
       "Autonomous 24/7 AI chat & voice agents, CRM pipelines, and workflow automation that cut manpower and multiply output.",
     href: "/services/ai-agents-bots",
-    stats: { scalability: 98, performance: 97, roi: 99 },
+    stats: { scalability: 98, performance: 97, reliability: 99 },
   },
   {
     number: "05",
@@ -67,7 +67,7 @@ const signatureServices = [
     description:
       "High-conversion web applications, responsive portals, and modern storefronts within our cloud-native software suite.",
     href: "/services/web-development",
-    stats: { scalability: 99, performance: 98, roi: 96 },
+    stats: { scalability: 99, performance: 98, reliability: 96 },
   },
   {
     number: "06",
@@ -76,7 +76,7 @@ const signatureServices = [
     description:
       "High-velocity online commerce systems engineered with frictionless checkout flows, inventory sync, and AOV optimization.",
     href: "/services/ecommerce-solutions",
-    stats: { scalability: 96, performance: 95, roi: 98 },
+    stats: { scalability: 96, performance: 95, reliability: 98 },
   },
   {
     number: "07",
@@ -85,7 +85,7 @@ const signatureServices = [
     description:
       "Data-driven acquisition campaigns, SEO/AEO, and conversion funnels orchestrated for compounding revenue growth.",
     href: "/services/digital-marketing",
-    stats: { scalability: 100, performance: 94, roi: 97 },
+    stats: { scalability: 100, performance: 94, reliability: 97 },
   },
   {
     number: "08",
@@ -94,7 +94,7 @@ const signatureServices = [
     description:
       "Precision B2B cold calling, SMS outreach, and high-deliverability email marketing engineered to maximize sales conversions.",
     href: "/cold-outreaching",
-    stats: { scalability: 98, performance: 97, roi: 99 },
+    stats: { scalability: 98, performance: 97, reliability: 99 },
   },
 ];
 
@@ -132,9 +132,9 @@ export function DevCrafterHomeExperience() {
               Our Engineering Philosophy
             </p>
             <h2 className="font-display text-[clamp(1.5rem,3.8vw,3.1rem)] font-bold leading-[1.2] tracking-tight text-slate-900">
-              We don&apos;t just build software. We engineer{" "}
+              We skip the agency buzzwords and ship{" "}
               <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-sky-600 bg-clip-text text-transparent">
-                digital prestige
+                software that works
               </span>
               .
             </h2>
@@ -298,13 +298,13 @@ export function DevCrafterHomeExperience() {
 
                   <div>
                     <div className="flex justify-between text-[10px] font-bold uppercase tracking-[0.18em] text-slate-300 sm:text-[11px]">
-                      <span>ROI Impact</span>
-                      <span className="text-amber-400">{activeService.stats.roi}%</span>
+                      <span>Reliability</span>
+                      <span className="text-amber-400">{activeService.stats.reliability}%</span>
                     </div>
                     <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-slate-900">
                       <div
                         className="h-full rounded-full bg-amber-400 transition-all duration-500"
-                        style={{ width: `${activeService.stats.roi}%` }}
+                        style={{ width: `${activeService.stats.reliability}%` }}
                       />
                     </div>
                   </div>

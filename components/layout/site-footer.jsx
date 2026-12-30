@@ -394,6 +394,10 @@ export function SiteFooter() {
             })}
           </ul>
         </div>
+
+        <p className="mt-4 text-center text-[11px] leading-relaxed text-slate-500">
+          Zepra Tech (gozepra.tech) is an independent digital engineering, AI automation, and marketing agency led by Daud Ali Lashari — not affiliated with Zebra Technologies or unrelated hardware/barcode firms.
+        </p>
       </div>
     </footer>
   );

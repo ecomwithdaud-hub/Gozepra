@@ -11,6 +11,39 @@ import { SmartImage } from "@/components/media/SmartImage";
 import { LoopVideo } from "@/components/media/LoopVideo";
 import { IMG_ASSETS } from "@/lib/assets";
 
+const SECTION_VISUALS_BY_CATEGORY = {
+  "Who We Are": [
+    "/blog/section_agency_1798013483053.jpg",
+    "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+  ],
+  Schools: [
+    "/assets/img/schools-hero.jpg",
+    "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=80",
+  ],
+  "Real Estate": [
+    "/blog/section_realestate_1798013484831.jpg",
+    "/assets/img/realestate-hero.jpg",
+    "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80",
+  ],
+  "AI & Automation": [
+    "/blog/section_ai_1798013482150.jpg",
+    "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+  ],
+  "Web & SaaS": [
+    "/blog/section_web_growth_1798013485548.jpg",
+    "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+  ],
+  "Growth & Memes": [
+    "/blog/section_web_growth_1798013485548.jpg",
+    "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=1200&q=80",
+    "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80",
+  ],
+};
+
 export function generateStaticParams() {
   return blogPosts.map((p) => ({ slug: p.slug }));
 }
@@ -114,6 +147,8 @@ export default async function BlogPostPage({ params }) {
             <BlogCover
               category={post.category}
               title={post.title}
+              coverImage={post.coverImage}
+              imageAlt={post.imageAlt}
               pose="happy"
               sticker={post.category}
               className="h-full rounded-none"
@@ -161,28 +196,47 @@ export default async function BlogPostPage({ params }) {
 
         {/* Sections */}
         <div className="space-y-10">
-          {post.sections.map((sec, idx) => (
-            <section key={sec.heading} id={`sec-${idx}`} className="space-y-4">
-              <h2 className="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl">
-                {sec.heading}
-              </h2>
-              {sec.paragraphs?.map((p) => (
-                <p key={p} className="text-base leading-relaxed text-slate-700">
-                  {p}
-                </p>
-              ))}
-              {sec.checklist && (
-                <ul className="space-y-2.5 rounded-2xl border border-slate-200 bg-slate-50 p-5">
-                  {sec.checklist.map((item) => (
-                    <li key={item} className="flex items-start gap-2.5 text-sm font-medium text-slate-800">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </section>
-          ))}
+          {post.sections.map((sec, idx) => {
+            const categoryPool =
+              SECTION_VISUALS_BY_CATEGORY[post.category] ||
+              SECTION_VISUALS_BY_CATEGORY["Web & SaaS"];
+            const sectionImage =
+              sec.image ||
+              categoryPool[(postIndex + idx) % categoryPool.length];
+
+            return (
+              <section key={sec.heading} id={`sec-${idx}`} className="space-y-4">
+                <h2 className="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl">
+                  {sec.heading}
+                </h2>
+                <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 shadow-sm">
+                  <img
+                    src={sectionImage}
+                    alt={`${post.title} — ${sec.heading}`}
+                    width={1200}
+                    height={675}
+                    loading="lazy"
+                    className="aspect-[16/9] w-full object-cover"
+                  />
+                </div>
+                {sec.paragraphs?.map((p) => (
+                  <p key={p} className="text-base leading-relaxed text-slate-700">
+                    {p}
+                  </p>
+                ))}
+                {sec.checklist && (
+                  <ul className="space-y-2.5 rounded-2xl border border-slate-200 bg-slate-50 p-5">
+                    {sec.checklist.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5 text-sm font-medium text-slate-800">
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            );
+          })}
         </div>
 
         {/* Inline Cartoon Meme Card */}
@@ -256,12 +310,24 @@ export default async function BlogPostPage({ params }) {
               <Link
                 key={r.slug}
                 href={`/blog/${r.slug}`}
-                className="rounded-2xl border border-slate-200 bg-slate-50 p-4 transition hover:border-blue-400"
+                className="group overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 transition hover:border-blue-400"
               >
-                <span className="text-[10px] font-bold uppercase text-blue-600">{r.category}</span>
-                <h3 className="mt-1 font-display text-sm font-bold text-slate-900 line-clamp-2">
-                  {r.title}
-                </h3>
+                <div className="aspect-[16/9] w-full overflow-hidden bg-slate-200">
+                  <img
+                    src={r.coverImage}
+                    alt={r.imageAlt || r.title}
+                    width={600}
+                    height={338}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
+                </div>
+                <div className="p-4">
+                  <span className="text-[10px] font-bold uppercase text-blue-600">{r.category}</span>
+                  <h3 className="mt-1 font-display text-sm font-bold text-slate-900 line-clamp-2 group-hover:text-blue-600">
+                    {r.title}
+                  </h3>
+                </div>
               </Link>
             ))}
           </div>
