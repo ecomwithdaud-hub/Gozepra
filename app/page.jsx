@@ -1,16 +1,30 @@
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { AeoStructuredAnswers } from "@/components/sections/aeo-structured-answers";
-import { AiToolsAutomationSection } from "@/components/sections/ai-tools-automation-section";
-import { ContactSection } from "@/components/sections/contact-section";
-import { DevCrafterHomeExperience } from "@/components/sections/devcrafter-home-experience";
 import { HomeHero } from "@/components/sections/home-hero";
 import { MemeWeekSection } from "@/components/sections/meme-week-section";
 import { HumanBusinessBridge } from "@/components/sections/human-business-bridge";
-import { InteractiveServiceDemos } from "@/components/sections/interactive-service-demos";
-import { TestimonialsSection } from "@/components/sections/testimonials-section";
-import { WhyUs } from "@/components/sections/why-us";
 import { services } from "@/lib/site";
 import { twelveServiceSlugs } from "@/lib/service-seo";
+
+const InteractiveServiceDemos = dynamic(() =>
+  import("@/components/sections/interactive-service-demos").then((m) => m.InteractiveServiceDemos)
+);
+const DevCrafterHomeExperience = dynamic(() =>
+  import("@/components/sections/devcrafter-home-experience").then((m) => m.DevCrafterHomeExperience)
+);
+const AiToolsAutomationSection = dynamic(() =>
+  import("@/components/sections/ai-tools-automation-section").then((m) => m.AiToolsAutomationSection)
+);
+const WhyUs = dynamic(() =>
+  import("@/components/sections/why-us").then((m) => m.WhyUs)
+);
+const TestimonialsSection = dynamic(() =>
+  import("@/components/sections/testimonials-section").then((m) => m.TestimonialsSection)
+);
+const ContactSection = dynamic(() =>
+  import("@/components/sections/contact-section").then((m) => m.ContactSection)
+);
 
 export const metadata = {
   title: {
