@@ -3,6 +3,7 @@ import { LanguageProvider } from "@/components/providers/language-provider";
 import { QuickConnectDock } from "@/components/ui/QuickConnectDock";
 import { TechCursor } from "@/components/ui/TechCursor";
 import { AcousticHaptics } from "@/components/ui/AcousticHaptics";
+import { PaperBurnLoader } from "@/components/ui/PaperBurnLoader";
 import { SiteShell } from "@/components/layout/site-shell";
 import { StructuredData } from "@/components/StructuredData";
 import { siteMeta, socialLinks } from "@/lib/site";
@@ -169,6 +170,7 @@ export default function RootLayout({ children }) {
         <LanguageProvider>
           <TechCursor />
           <AcousticHaptics />
+          <PaperBurnLoader />
           <QuickConnectDock />
           <SiteShell>{children}</SiteShell>
         </LanguageProvider>
