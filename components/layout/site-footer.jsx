@@ -58,6 +58,7 @@ const navigationGroups = [
   {
     title: "Products / Tech Stack",
     links: [
+      { label: "Jharoka", href: "/products/jharoka" },
       { label: "Web Platforms", href: "/website-development" },
       { label: "Mobile Platforms", href: "/services" },
       { label: "APIs", href: "/services" },

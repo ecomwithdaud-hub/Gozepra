@@ -6,6 +6,7 @@ export default function sitemap() {
     "/",
     "/about",
     "/services",
+    "/products/jharoka",
     "/portfolio",
     "/blog",
     "/memes",

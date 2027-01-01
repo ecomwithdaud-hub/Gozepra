@@ -34,6 +34,7 @@ const navTranslationKeys = {
   "/": "nav.home",
   "/about": "nav.about",
   "/services": "nav.services",
+  "/products/jharoka": "nav.products",
   "/portfolio": "nav.portfolio",
   "/blog": "nav.blog",
   "/memes": "nav.memes",
@@ -309,7 +310,7 @@ export function SiteHeader() {
                     isActive && "border border-cyan-500/40 bg-cyan-950/60 text-cyan-300 shadow-sm hover:bg-cyan-900/60 hover:text-cyan-200",
                   )}
                 >
-                  {t(navTranslationKeys[item.href] ?? "nav.contact")}
+                  {t(navTranslationKeys[item.href] ?? "nav.contact") || item.label}
                 </Link>
               );
             })}

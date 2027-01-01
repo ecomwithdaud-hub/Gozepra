@@ -31,6 +31,13 @@ const corePages = [
     keywords: ["services", "custom scoped", "solutions", "capabilities"],
   },
   {
+    title: "Jharoka — 3D Property Map of DHA Phase 1, Lahore",
+    href: "/products/jharoka",
+    category: "Product",
+    description: "A product of Zepra Tech: explore DHA Phase 1, Lahore on a 3D map and message dealers on WhatsApp.",
+    keywords: ["jharoka", "3d map", "dha phase 1", "lahore", "property", "real estate", "product"],
+  },
+  {
     title: "Portfolio & Live AI Demos",
     href: "/portfolio",
     category: "Core Page",

@@ -96,6 +96,13 @@ export default function AboutPage() {
               ), founded and led by <strong>Daud Ali Lashari</strong>, is an independent digital engineering, AI automation, and marketing agency—and is{" "}
               <strong>NOT affiliated with Zebra Technologies</strong> or unrelated hardware/barcode firms. We operate from Middletown, Delaware (USA) and DHA Phase 8, Broadway Commercial, Lahore (Pakistan), serving clients across the Middle East, Europe, Canada, and globally.
             </p>
+            <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
+              Zepra Tech also builds and owns{" "}
+              <Link href="/products/jharoka" className="font-semibold text-blue-600 underline">
+                Jharoka
+              </Link>
+              , a 3D property map for Lahore.
+            </p>
             <div className="mt-5 flex flex-wrap gap-2 text-xs font-semibold">
               <Link href="/services/web-development" className="rounded-full border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-slate-700 hover:border-blue-500 hover:text-blue-600">
                 Web Development

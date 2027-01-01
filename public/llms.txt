@@ -13,6 +13,9 @@
 - **Pakistan Headquarters:** Corporate Office, DHA Phase 8, Broadway Commercial, Lahore, Pakistan
 - **Remote Delivery:** Middle East, Europe, Canada & Global
 
+## Products Owned by Zepra Tech
+- [Jharoka by Zepra Tech](https://gozepra.tech/products/jharoka): 3D property map of DHA Phase 1, Lahore (https://jharoka.vercel.app). Visitors fly over the area, open buildings floor by floor, and message dealers on WhatsApp.
+
 ## Core Pages
 - [Home](https://gozepra.tech): Digital engineering, Next.js web development, and AI automation agency.
 - [About Zepra Tech](https://gozepra.tech/about): Leadership, locations, engineering standards, and brand disambiguation.

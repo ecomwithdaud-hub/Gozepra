@@ -127,6 +127,35 @@ export default function RealEstateIndustryPage() {
           </div>
         </section>
 
+        {/* Own Property Product */}
+        <section className="rounded-3xl border-2 border-slate-900 bg-slate-50 p-6 shadow-[4px_4px_0px_#0f172a] sm:p-8">
+          <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+            <div className="max-w-2xl space-y-2">
+              <img
+                src="/jharoka/logos/jharoka-logo-dark-text.png"
+                alt="Jharoka logo"
+                width={150}
+                height={42}
+                loading="lazy"
+                className="h-8 w-auto object-contain"
+              />
+              <h2 className="font-display text-xl font-black text-slate-900 sm:text-2xl">
+                We run our own property product
+              </h2>
+              <p className="text-sm leading-relaxed text-slate-600">
+                Zepra Tech builds and owns Jharoka, a 3D property map of DHA Phase 1, Lahore where visitors open buildings floor by floor and message dealers on WhatsApp.
+              </p>
+            </div>
+            <Link
+              href="/products/jharoka"
+              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-blue-600 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-blue-700"
+            >
+              <span>See Jharoka</span>
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+        </section>
+
         {/* How We Work */}
         <section>
           <h2 className="font-display text-2xl font-black text-slate-900 sm:text-3xl">

@@ -4,6 +4,7 @@ import { AeoStructuredAnswers } from "@/components/sections/aeo-structured-answe
 import { HomeHero } from "@/components/sections/home-hero";
 import { MemeWeekSection } from "@/components/sections/meme-week-section";
 import { HumanBusinessBridge } from "@/components/sections/human-business-bridge";
+import { OurProductsSection } from "@/components/sections/our-products-section";
 import { services } from "@/lib/site";
 import { twelveServiceSlugs } from "@/lib/service-seo";
 
@@ -66,6 +67,7 @@ export default function HomePage() {
       <HomeHero />
       <MemeWeekSection />
       <HumanBusinessBridge />
+      <OurProductsSection />
       <InteractiveServiceDemos />
       <DevCrafterHomeExperience />
       {/* AI Tools & Automation section placed between the portfolio teaser and the stats row (WhyUs) */}
